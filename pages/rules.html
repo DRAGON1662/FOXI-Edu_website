@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Foxi Education | Тест</title>
+    <link rel="icon" type="image/x-icon" href="../img/icons/fav-icon-small.png">
+    <!-- Глобальні стилі -->
+    <link rel="stylesheet" href="../style/style.css">
+    <link rel="stylesheet" href="../style/fonts.css">
+
+    <!-- Секції -->
+    <link rel="stylesheet" href="../style/hero.css">
+    <link rel="stylesheet" href="../style/headerStyle.css">
+    <link rel="stylesheet" href="../style/footerStyle.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        main {
+            width: 80%;
+            max-width: 1900px;
+            margin: 0 auto;
+            padding: 120px 0;
+            position: relative;
+        }
+
+        h1,
+        h2,
+        h3 {
+            margin: 10px 0;
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        ul,
+        ol {
+            list-style-position: inside;
+            margin: 10px 0;
+        }
+
+        .to-top {
+            position: fixed;
+        }
+
+        @media screen and (max-width: 475px) {
+            main {
+                width: 90%;
+            }
+
+            h1 {
+                font-size: 26px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="loader-wrapper">
+        <div class="loader">
+            <svg id="pegtopone" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 100 100">
+                <defs>
+                    <filter id="shine">
+                        <feGaussianBlur stdDeviation="3"></feGaussianBlur>
+                    </filter>
+                    <mask id="mask">
+                        <path
+                            d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                            fill="white"></path>
+                    </mask>
+                    <radialGradient id="gradient-1" cx="50" cy="66" fx="50" fy="66" r="30"
+                        gradientTransform="translate(0 35) scale(1 0.5)" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="black" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="black" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-2" cx="55" cy="20" fx="55" fy="20" r="30"
+                        gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="white" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="white" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="white" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-3" cx="85" cy="50" fx="85" fy="50" xlink:href="#gradient-2">
+                    </radialGradient>
+                    <radialGradient id="gradient-4" cx="50" cy="58" fx="50" fy="58" r="60"
+                        gradientTransform="translate(0 47) scale(1 0.2)" xlink:href="#gradient-3"></radialGradient>
+                    <linearGradient id="gradient-5" x1="50" y1="90" x2="50" y2="10" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.2"></stop>
+                        <stop offset="40%" stop-color="black" stop-opacity="0"></stop>
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="currentColor"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-1)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="none" stroke="white" opacity="0.3" stroke-width="3" filter="url(#shine)"
+                        mask="url(#mask)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-2)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-3)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-4)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-5)"></path>
+                </g>
+            </svg>
+            <svg id="pegtoptwo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 100 100">
+                <defs>
+                    <filter id="shine">
+                        <feGaussianBlur stdDeviation="3"></feGaussianBlur>
+                    </filter>
+                    <mask id="mask">
+                        <path
+                            d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                            fill="white"></path>
+                    </mask>
+                    <radialGradient id="gradient-1" cx="50" cy="66" fx="50" fy="66" r="30"
+                        gradientTransform="translate(0 35) scale(1 0.5)" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="black" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="black" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-2" cx="55" cy="20" fx="55" fy="20" r="30"
+                        gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="white" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="white" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="white" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-3" cx="85" cy="50" fx="85" fy="50" xlink:href="#gradient-2">
+                    </radialGradient>
+                    <radialGradient id="gradient-4" cx="50" cy="58" fx="50" fy="58" r="60"
+                        gradientTransform="translate(0 47) scale(1 0.2)" xlink:href="#gradient-3"></radialGradient>
+                    <linearGradient id="gradient-5" x1="50" y1="90" x2="50" y2="10" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.2"></stop>
+                        <stop offset="40%" stop-color="black" stop-opacity="0"></stop>
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="currentColor"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-1)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="none" stroke="white" opacity="0.3" stroke-width="3" filter="url(#shine)"
+                        mask="url(#mask)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-2)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-3)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-4)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-5)"></path>
+                </g>
+            </svg>
+            <svg id="pegtopthree" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 100 100">
+                <defs>
+                    <filter id="shine">
+                        <feGaussianBlur stdDeviation="3"></feGaussianBlur>
+                    </filter>
+                    <mask id="mask">
+                        <path
+                            d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                            fill="white"></path>
+                    </mask>
+                    <radialGradient id="gradient-1" cx="50" cy="66" fx="50" fy="66" r="30"
+                        gradientTransform="translate(0 35) scale(1 0.5)" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="black" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="black" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-2" cx="55" cy="20" fx="55" fy="20" r="30"
+                        gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="white" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="white" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="white" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-3" cx="85" cy="50" fx="85" fy="50" xlink:href="#gradient-2">
+                    </radialGradient>
+                    <radialGradient id="gradient-4" cx="50" cy="58" fx="50" fy="58" r="60"
+                        gradientTransform="translate(0 47) scale(1 0.2)" xlink:href="#gradient-3"></radialGradient>
+                    <linearGradient id="gradient-5" x1="50" y1="90" x2="50" y2="10" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.2"></stop>
+                        <stop offset="40%" stop-color="black" stop-opacity="0"></stop>
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="currentColor"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-1)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="none" stroke="white" opacity="0.3" stroke-width="3" filter="url(#shine)"
+                        mask="url(#mask)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-2)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-3)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-4)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-5)"></path>
+                </g>
+            </svg>
+        </div>
+    </div>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="../index.html">
+                    <img src="../img/Foxi-logo-1.png" alt="">
+                </a>
+
+            </div>
+            <nav class="desktop-nav">
+                <a href="../index.html#about-us">Про&nbsp;нас</a>
+                <a href="../index.html#services">Послуги</a>
+                <a href="../index.html#advantages">Переваги</a>
+                <a href="../index.html#faq">Часті&nbsp;питання</a>
+                <a href="certificates.html">Сертифікати</a>
+                <a href="quizz.html">Тест</a>
+            </nav>
+            <div class="mobile-nav">
+                <button class="mobile-cta-button btn-pulse openModal" data-option="">
+                    <!-- <span class="sparkle-icon">✨</span> -->
+                    Почни вже зараз
+                </button>
+                <div class="button-container">
+                    <button class="cta-button btn-pulse openModal" data-option="">
+                        <!-- <span class="sparkle-icon">✨</span> -->
+                        Почни вже зараз
+                    </button>
+                    <button class="hamburger" id="hamburger-btn">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="../index.html#about-us">Про нас</a>
+            <a href="../index.html#services">Послуги</a>
+            <a href="../index.html#advantages">Переваги</a>
+            <a href="../index.html#faq">Часті питання</a>
+            <a href="certificates.html">Сертифікати</a>
+            <a href="quizz.html">Пройти тест</a>
+        </div>
+    </header>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-wave"></div>
+            <span class="close"><i class="fa-solid fa-circle-xmark"></i></span>
+            <div class="login-box">
+                <h2>Запишіться на пробний урок з англійської мови БЕЗКОШТОВНО!</h2>
+
+                <form id="modal-form">
+                    <input type="text" name="sender_name" placeholder="Ім’я" required>
+                    <input type="email" name="sender_email" placeholder="Email" required>
+                    <input type="tel" id="phone" name="sender_tel" placeholder="Ваш телефон (068...)"
+                        pattern="\(\d{3}\)\s\d{3}-\d{4}" required>
+                    <select name="service" id="service-select" required>
+                        <option value="" disabled selected>Оберіть варіант</option>
+                        <option value="Безкоштовна консультація">Безкоштовна консультація</option>
+                        <option value="Пробний урок">Пробний урок</option>
+                        <option value="НМТ">Підготовка до НМТ</option>
+                        <option value="Індивідуальні заняття">Індивідуальні заняття</option>
+                        <option value="Групові заняття">Групові заняття</option>
+                        <option value="Парні заняття">Парні заняття</option>
+                        <option value="Корпоративні заняття">Корпоративні заняття</option>
+                    </select>
+                    <textarea name="message" placeholder="Коментар:" rows="3"></textarea>
+                    <button type="submit">Відправити</button>
+                    <p class="privacy">Відправляючи форму, я даю згоду на обробку персональних даних</p>
+                </form>
+                <!-- Повідомлення з форми -->
+                <div id="form-response"></div>
+            </div>
+        </div>
+    </div>
+
+    <main id="top">
+        <a href="#top" class="to-top"><button class="cta-button btn-pulse" aria-label="to top"><i
+                    class="fa-solid fa-turn-up"></i></button></a>
+        <h1>Правила навчального простору «FOXI Education»</h1>
+
+        <p>Навчальний простір «FOXI Education» — це місце, де найвищими цінностями є партнерство та розвиток. Ми
+            піклуємось про викладачів та учасників, тому ці правила створені для того, щоб навчальний процес був для
+            всіх максимально приємним та безпечним.</p>
+
+        <p>Навчальний простір «FOXI Education» — це про безпеку, партнерство, повагу та легку взаємодію в процесі
+            вивчення англійської мови.</p>
+
+        <h2>Під час проведення онлайн-занять Учасник повинен:</h2>
+        <ul>
+            <li>Справно відвідувати онлайн заняття у погоджені графіком дні та час, приєднуватись на заняття вчасно;
+            </li>
+            <li>Дотримуватись загальноприйнятих етичних норм поведінки;</li>
+            <li>Не заважати іншим учасникам сприймати інформацію, не перебивати під час відповідей чи запитань;</li>
+            <li>Брати активну участь у процесі проведення заняття;</li>
+            <li>Виконувати вимоги та рекомендації викладача/спікера, дотримуватись плану заняття;</li>
+            <li>Вимикати мобільні телефони та інші пристрої, що заважають проведенню заняття. Якщо заняття проводиться з
+                телефону — вимкнути всі сторонні додатки;</li>
+            <li>Не вживати продукти харчування під час онлайн-занять;</li>
+            <li>Забезпечити відсутність сторонніх осіб під час заняття, крім безпосередніх учасників.</li>
+        </ul>
+
+        <p>Винятком є присутність малолітньої/неповнолітньої дитини та її офіційного представника старше 18 років
+            (батьки, опікун або інший родич, здатний контролювати поведінку дитини).</p>
+
+        <p>Для учасників молодше 18 років навчальний простір «FOXI Education» може дозволити проведення онлайн-заняття
+            без участі офіційного представника <strong>за письмовою заявою та під повну відповідальність
+                батьків</strong>. Рішення приймає викладач після не менше двох занять з дитиною у присутності офіційного
+            представника.</p>
+
+        <p>Для більш ефективного засвоєння матеріалу учасники повинні вчасно виконувати додаткові, домашні чи самостійні
+            завдання.</p>
+
+        <h2>Під час спілкування у груповому чаті / телеграм-каналі Учасник повинен:</h2>
+        <ul>
+            <li>Не погрожувати учасникам чату / телеграм-каналу / інстаграм-сторінки FOXI Education;</li>
+            <li>Дотримуватись етичних норм поведінки;</li>
+            <li>Бути ввічливим і доброзичливим у спілкуванні;</li>
+            <li>Не вживати нецензурні висловлювання, не створювати конфліктні ситуації;</li>
+            <li>Не провокувати інших учасників;</li>
+            <li>Проявляти толерантність і не принижувати за мовними чи будь-якими іншими ознаками;</li>
+            <li>Давати можливість кожному висловлювати свою думку;</li>
+            <li>Не допускати третіх осіб до використання навчальних матеріалів;</li>
+            <li>Не здійснювати дії, що суперечать законодавству України.</li>
+        </ul>
+
+        <h2>Категорично заборонено:</h2>
+        <ul>
+            <li>Проводити рекламу свого чи чужого бізнесу, продавати або рекламувати будь-що;</li>
+            <li>Вживати ненормативну лексику і жести;</li>
+            <li>Зневажливо ставитись або ображати учасників;</li>
+            <li>Будь-які прояви расизму, ейджизму, булінгу тощо;</li>
+            <li>Перебувати під дією алкогольних, наркотичних або інших речовин.</li>
+        </ul>
+
+        <p>У разі порушення цих умов викладач має право <strong>негайно завершити індивідуальне заняття</strong>.
+            Під час парного чи групового заняття — відключити учасника.
+            Кошти за перервані заняття <strong>не повертаються</strong>.</p>
+
+        <p>При повторному порушенні навчальний простір «FOXI Education» має право <strong>в односторонньому порядку
+                відмовитись від подальшого надання послуг</strong> без повернення коштів.</p>
+
+        <h3>Також заборонено:</h3>
+        <ul>
+            <li>Поширювати неправдиву інформацію, яка шкодить репутації FOXI Education, організаторів, викладачів,
+                спікерів або інших осіб.</li>
+        </ul>
+
+        <p>За такі дії передбачена <strong>відповідальність у вигляді штрафу 100 000,00 грн</strong> за кожен виявлений
+            випадок.</p>
+
+        <p>При порушенні правил учасник може бути:</p>
+        <ul>
+            <li>не допущений до занять;</li>
+            <li>видалений із чату / телеграм-каналу;</li>
+            <li>позбавлений доступу до курсу без повернення коштів.</li>
+        </ul>
+
+        <p>Два або більше порушення є підставою для припинення надання послуг та розірвання договору без повернення
+            сплачених коштів, які вважаються штрафом за порушення умов договору.</p>
+
+        <h2>Рекомендації</h2>
+        <p>Якщо вам не підходить викладач, розклад або план занять — повідомте про це викладача або представника
+            навчального простору «FOXI Education» Сухорукову Анастасію.
+            Навчальний простір «FOXI Education» завжди знайде комфортний для вас варіант!</p>
+
+
+    </main>
+    <footer class="footer fade-in">
+        <div class="footer-top">
+            <div class="logo-contact">
+                <img src="../img/foxi-sticer-3.png" width="100" alt="Logo" class="logo" />
+                <p>contact@foxi.education</p>
+                <p>+38(073) 398-8175</p>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="../index.html#about-us">Про&nbsp;нас</a>
+                <a href="../index.html#services">Послуги</a>
+                <a href="../index.html#advantages">Переваги</a>
+                <a href="../index.html#faq">Часті&nbsp;питання</a>
+                <a href="certificates.html">Сертифікати</a>
+                <a href="quizz.html">Пройти&nbsp;тест</a>
+            </nav>
+
+            <div class="social">
+                <a href="https://www.instagram.com/foxi_edu" target="_blank" class="cta-button">Instagram</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="legal-links">
+                <a href="policy.html" target="_blank">Політика конфіденційності</a>
+                <a href="../img/rules/Оферта FOXI.pdf" download>Оферта</a>
+                <a href="../img/rules/Згода_на_обробку_персональних_даних_FOXI.pdf" download>Обробка даних</a>
+                <a href="rules.html" target="_blank">Правила</a>
+            </div>
+            <p class="copyright">© 2025 Foxi — Усі права захищені.</p>
+        </div>
+    </footer>
+
+    <script src="../script/script.js"></script>
+</body>
+
+</html>

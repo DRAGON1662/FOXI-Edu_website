@@ -1,0 +1,105 @@
+/* Контейнер хвиль */
+.waves {
+    position: absolute;
+    bottom: -25px;
+    width: 100%;
+    height: 20%;
+    overflow: hidden;
+    line-height: 0;
+    /* z-index: -3; */
+}
+.about-us .waves {
+    bottom: -150px;
+    transform: scaleY(-1);
+    z-index: 1;
+    height: 10%;
+}
+
+.waves svg {
+    position: absolute;
+    bottom: 0;
+    width: 200%;
+    height: 100%;
+    /* backdrop-filter: blur(2px); */
+}
+
+/* Перша хвиля (основна, непрозора) */
+.wave1 {
+    z-index: -2;
+    opacity: 0.9;
+    animation: waveMove1 15s linear alternate infinite;
+}
+
+/* Друга хвиля (прозорість 0.8, інша швидкість) */
+.wave2 {
+    z-index: -1;
+    opacity: 0.8;
+    animation: waveMove2 18s linear infinite reverse;
+}
+
+/* Третя хвиля (прозорість 0.8, ще інша швидкість) */
+.wave3 {
+    z-index: 0;
+    opacity: 1;
+    animation: waveMove3 21s 3s ease-in-out alternate infinite;
+}
+
+/* Анімації */
+@keyframes waveMove1 {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(-50%);
+    }
+}
+
+@keyframes waveMove2 {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(-30%);
+    }
+}
+
+@keyframes waveMove3 {
+
+    0%,
+    100% {
+        transform: translateX(0);
+    }
+
+    50% {
+        transform: translateX(-50%);
+    }
+
+}
+
+.wave1 path {
+    fill: rgba(255, 192, 203, 0.8);
+}
+.wave2 path {
+    fill: rgba(221, 160, 221, 0.6);
+}
+.wave3 path {
+    fill: white;
+}
+
+@media screen and (max-width: 900px) {
+    .waves{
+        bottom: -85px;
+    }
+    .about-us .waves{
+        width: 100%;
+        height: 5%;
+        bottom: -70px;
+    }
+    
+}

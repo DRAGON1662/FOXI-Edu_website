@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foxi Education</title>
+    <link rel="icon" type="image/x-icon" href="img/icons/fav-icon-small.png">
+    <!-- Глобальні стилі -->
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/fonts.css">
+
+    <!-- Секції -->
+    <link rel="stylesheet" href="style/headerStyle.css">
+    <link rel="stylesheet" href="style/hero.css">
+    <link rel="stylesheet" href="style/about.css">
+    <link rel="stylesheet" href="style/services.css">
+    <link rel="stylesheet" href="style/advantages.css">
+    <link rel="stylesheet" href="style/achievments.css">
+    <link rel="stylesheet" href="style/faq.css">
+    <link rel="stylesheet" href="style/reviews.css">
+    <link rel="stylesheet" href="style/cards.css">
+    <link rel="stylesheet" href="style/footerStyle.css">
+    <link rel="stylesheet" href="style/wavesAnimation.css">
+    <link rel="stylesheet" href="style/slider.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+        integrity="sha512-z3gLpd7yknf1YoNbCzqRKc4qyor8gaKU1qmn+CShxbuBusANI9QpRohGBreCFkKxLhei6S9CQXFEbbKuqLg0DA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <div class="loader-wrapper">
+        <div class="loader">
+            <svg id="pegtopone" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 100 100">
+                <defs>
+                    <filter id="shine">
+                        <feGaussianBlur stdDeviation="3"></feGaussianBlur>
+                    </filter>
+                    <mask id="mask">
+                        <path
+                            d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                            fill="white"></path>
+                    </mask>
+                    <radialGradient id="gradient-1" cx="50" cy="66" fx="50" fy="66" r="30"
+                        gradientTransform="translate(0 35) scale(1 0.5)" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="black" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="black" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-2" cx="55" cy="20" fx="55" fy="20" r="30"
+                        gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="white" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="white" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="white" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-3" cx="85" cy="50" fx="85" fy="50" xlink:href="#gradient-2">
+                    </radialGradient>
+                    <radialGradient id="gradient-4" cx="50" cy="58" fx="50" fy="58" r="60"
+                        gradientTransform="translate(0 47) scale(1 0.2)" xlink:href="#gradient-3"></radialGradient>
+                    <linearGradient id="gradient-5" x1="50" y1="90" x2="50" y2="10" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.2"></stop>
+                        <stop offset="40%" stop-color="black" stop-opacity="0"></stop>
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="currentColor"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-1)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="none" stroke="white" opacity="0.3" stroke-width="3" filter="url(#shine)"
+                        mask="url(#mask)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-2)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-3)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-4)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-5)"></path>
+                </g>
+            </svg>
+            <svg id="pegtoptwo" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 100 100">
+                <defs>
+                    <filter id="shine">
+                        <feGaussianBlur stdDeviation="3"></feGaussianBlur>
+                    </filter>
+                    <mask id="mask">
+                        <path
+                            d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                            fill="white"></path>
+                    </mask>
+                    <radialGradient id="gradient-1" cx="50" cy="66" fx="50" fy="66" r="30"
+                        gradientTransform="translate(0 35) scale(1 0.5)" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="black" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="black" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-2" cx="55" cy="20" fx="55" fy="20" r="30"
+                        gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="white" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="white" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="white" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-3" cx="85" cy="50" fx="85" fy="50" xlink:href="#gradient-2">
+                    </radialGradient>
+                    <radialGradient id="gradient-4" cx="50" cy="58" fx="50" fy="58" r="60"
+                        gradientTransform="translate(0 47) scale(1 0.2)" xlink:href="#gradient-3"></radialGradient>
+                    <linearGradient id="gradient-5" x1="50" y1="90" x2="50" y2="10" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.2"></stop>
+                        <stop offset="40%" stop-color="black" stop-opacity="0"></stop>
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="currentColor"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-1)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="none" stroke="white" opacity="0.3" stroke-width="3" filter="url(#shine)"
+                        mask="url(#mask)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-2)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-3)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-4)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-5)"></path>
+                </g>
+            </svg>
+            <svg id="pegtopthree" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                viewBox="0 0 100 100">
+                <defs>
+                    <filter id="shine">
+                        <feGaussianBlur stdDeviation="3"></feGaussianBlur>
+                    </filter>
+                    <mask id="mask">
+                        <path
+                            d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                            fill="white"></path>
+                    </mask>
+                    <radialGradient id="gradient-1" cx="50" cy="66" fx="50" fy="66" r="30"
+                        gradientTransform="translate(0 35) scale(1 0.5)" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="black" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="black" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-2" cx="55" cy="20" fx="55" fy="20" r="30"
+                        gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="white" stop-opacity="0.3"></stop>
+                        <stop offset="50%" stop-color="white" stop-opacity="0.1"></stop>
+                        <stop offset="100%" stop-color="white" stop-opacity="0"></stop>
+                    </radialGradient>
+                    <radialGradient id="gradient-3" cx="85" cy="50" fx="85" fy="50" xlink:href="#gradient-2">
+                    </radialGradient>
+                    <radialGradient id="gradient-4" cx="50" cy="58" fx="50" fy="58" r="60"
+                        gradientTransform="translate(0 47) scale(1 0.2)" xlink:href="#gradient-3"></radialGradient>
+                    <linearGradient id="gradient-5" x1="50" y1="90" x2="50" y2="10" gradientUnits="userSpaceOnUse">
+                        <stop offset="0%" stop-color="black" stop-opacity="0.2"></stop>
+                        <stop offset="40%" stop-color="black" stop-opacity="0"></stop>
+                    </linearGradient>
+                </defs>
+                <g>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="currentColor"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-1)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="none" stroke="white" opacity="0.3" stroke-width="3" filter="url(#shine)"
+                        mask="url(#mask)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-2)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-3)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-4)"></path>
+                    <path
+                        d="M63,37c-6.7-4-4-27-13-27s-6.3,23-13,27-27,4-27,13,20.3,9,27,13,4,27,13,27,6.3-23,13-27,27-4,27-13-20.3-9-27-13Z"
+                        fill="url(#gradient-5)"></path>
+                </g>
+            </svg>
+        </div>
+
+
+    </div>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/Foxi-logo-1.png" alt="">
+                </a>
+
+            </div>
+            <nav class="desktop-nav">
+                <a href="#about-us">Про нас</a>
+                <a href="#services">Послуги</a>
+                <a href="#advantages">Переваги</a>
+                <a href="#faq">Часті питання</a>
+                <a href="pages/certificates.html">Сертифікати</a>
+                <a href="pages/quizz.html">Тест</a>
+            </nav>
+            <div class="mobile-nav">
+                <button class="mobile-cta-button btn-pulse openModal" aria-label="start now" data-option="">
+                    <!-- <span class="sparkle-icon">✨</span> -->
+                    Почни вже зараз
+                </button>
+                <div class="button-container">
+                    <button class="cta-button btn-pulse openModal" aria-label="start now" data-option="">
+                        <!-- <span class="sparkle-icon">✨</span> -->
+                        Почни вже зараз
+                    </button>
+                    <button class="hamburger" id="hamburger-btn" aria-label="mobile menu">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#about-us">Про нас</a>
+            <a href="#services">Послуги</a>
+            <a href="#advantages">Переваги</a>
+            <a href="#faq">Часті питання</a>
+            <a href="pages/certificates.html">Сертифікати</a>
+            <a href="pages/quizz.html">Пройти тест</a>
+        </div>
+    </header>
+    <section class="hero-section" id="top">
+
+        <div class="waves">
+            <!-- хвиля 1 -->
+            <svg class="wave1" viewBox="0 0 1200 140" preserveAspectRatio="none">
+                <path d="M0,30 
+             C150,60 300,0 450,30 
+             C600,60 750,0 900,30 
+             C1050,60 1200,0 1350,30 
+             L1350,120 L0,120 Z"></path>
+            </svg>
+
+            <!-- хвиля 2 -->
+            <svg class="wave2" viewBox="0 0 1200 130" preserveAspectRatio="none">
+                <path d="M0,30 
+             C150,60 300,0 450,30 
+             C600,60 750,0 900,30 
+             C1050,60 1200,0 1350,30 
+             L1350,120 L0,120 Z"></path>
+            </svg>
+
+            <!-- хвиля 3 -->
+            <svg class="wave3" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,30 
+             C150,60 300,0 450,30 
+             C600,60 750,0 900,30 
+             C1050,60 1200,0 1350,30 
+             L1350,120 L0,120 Z"></path>
+            </svg>
+
+        </div>
+        <div class="container">
+            <div class="info-side fade-in">
+                <h1>Англійська, <br>яка працює для тебе</h1>
+                <h2>Ми тебе розуміємо — бо самі це проходили. <br>
+                    Наш підхід — без сорому, страху й зубріння. <br> Тільки прогрес, підтримка й реальні результати.
+                </h2>
+
+                <div class="button-wrapper">
+                    <button class="cta-button primary-btn openModal" data-option="" aria-label="start education">Розпочати навчання</button>
+                    <button class="cta-button secondary-btn" aria-label="find out"><a href="#about-us">Дізнатись більше</a></button>
+                </div>
+            </div>
+            <div class="img-side fade-in">
+                <div class="img-container">
+                    <img src="img/hero-bubble1.PNG" class="hero-bubble1 lazy" alt="bubble">
+                    <img src="img/hero-image.png" class="hero-foxi lazy" alt="">
+                    <img src="img/hero-bubble2.PNG" class="hero-bubble2 lazy" alt="bubble">
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-wave"></div>
+            <span class="close"><i class="fa-solid fa-circle-xmark"></i></span>
+            <div class="login-box">
+                <h2>Запишіться на пробний урок з англійської мови БЕЗКОШТОВНО!</h2>
+
+                <form id="modal-form">
+                    <input type="text" name="sender_name" placeholder="Ім’я" required>
+                    <input type="email" name="sender_email" placeholder="Email" required>
+                    <input type="tel" id="phone" name="sender_tel" placeholder="Ваш телефон (068...)"
+                        pattern="\(\d{3}\)\s\d{3}-\d{4}" required>
+                    <select name="service" id="service-select" required>
+                        <option value="" disabled selected>Оберіть варіант</option>
+                        <option value="Безкоштовна консультація">Безкоштовна консультація</option>
+                        <option value="Пробний урок">Пробний урок</option>
+                        <option value="Індивідуальні заняття">Індивідуальні заняття</option>
+                        <option value="Групові заняття">Групові заняття</option>
+                        <option value="Парні заняття">Парні заняття</option>
+                        <option value="Корпоративні заняття">Корпоративні заняття</option>
+                    </select>
+                    <textarea name="message" placeholder="Коментар:" rows="3"></textarea>
+                    <button type="submit" aria-label="send form">Відправити</button>
+                    <p class="privacy">Відправляючи форму, я даю згоду на обробку персональних даних</p>
+                </form>
+                <!-- Повідомлення з форми -->
+                <div id="form-response"></div>
+            </div>
+        </div>
+    </div>
+    <section class="about-us" id="about-us">
+        <div class="container">
+            <h2>Чому саме Foxi?</h2>
+            <h3>Спойлер: бо ми не про уроки. Ми про трансформації.</h3>
+
+            <div class="why-grid">
+                <div class="why-card fade-in-left-rotate">
+                    <img src="img/icons/sparkle.png" alt="Викладачі" class="lazy">
+                    <p>
+                        <strong> Гнучка програма під ваш запит.</strong> <br>
+                        Підбираємо навчання під ваші цілі, темп і формат.
+                        Жодних “стандартних курсів” — тільки те, що реально працює для вас.
+                    </p>
+                </div>
+                <div class="why-card fade-in-left-rotate">
+                    <img src="img/icons/stock-market.png" alt="Методика" class="lazy">
+                    <p>
+                        <strong> Методика, яка дає результат</strong> <br>
+                        Ми поєднали сучасну лінгвістику, психологію та коучинг, щоб навчання було ефективним, легким і
+                        натхненним.
+                    </p>
+                </div>
+                <div class="why-card fade-in-left-rotate">
+
+                    <img src="img/icons/computer.png" alt="Онлайн формат" class="lazy">
+                    <p>
+                        <strong> Інтерактивна платформа 24/7. </strong> <br>
+                        Доступ до матеріалів, домашок, ігор та записів уроків у будь-який час.
+                        Ви вчитеся там, де зручно.
+
+                    </p>
+                </div>
+                <div class="why-card fade-in-left-rotate">
+                    <img src="img/icons/arctic-fox.png" alt="Підтримка" class="lazy">
+                    <p>
+                        <strong>Понад 1000 задоволених учнів.</strong> <br>
+                        Foxi — це не просто школа, а спільнота людей, які вже заговорили англійською і повірили в себе.
+                    </p>
+                </div>
+            </div>
+
+            <div class="info-wrapper">
+                <div class="info-left fade-in">
+                    <h2 class="hover-underline">Чому обирають нас?</h2>
+                    <p>
+                        <b>Ми розуміємо, що вибір школи англійської — це важливий крок. </b>
+                        Тому ми створили простір, де навчання не викликає стрес, а дарує радість і впевненість.
+
+                    </p>
+                    <div class="list-and-img">
+                        <img src="img/foxi-heart.png" alt="" class="lazy">
+                        <ul>
+                            <li><img src="img/icons/tick.png" alt="" class="lazy">
+                                <span><b>Індивідуальний підхід, який дійсно відчувається.</b> <br>
+                                    У нас немає шаблонів — є ви та ваша історія.
+                                    Ми знайомимося з вашими цілями, сильними сторонами і створюємо персональну програму.
+                                    🕓 Починаємо із короткого опитування та безкоштовного пробного уроку — це як перше
+                                    побачення з мовою, тільки без стресу 😉
+                                    PS: можна замовити безкоштовну консультацію в будь-який момент.
+                                </span>
+                            </li>
+                            <li><img src="img/icons/tick.png" alt="" class="lazy">
+                                <span><b>Викладачі, які надихають.</b> <br>
+                                    У нас працюють не просто фахівці. У нас викладають люди, що дійсно люблять
+                                    викладати. Це українські експерти з унікальним підходом і носії мови з усього світу,
+                                    які відкриють вам не лише мову, а й культуру, інтонацію, відчуття живого
+                                    спілкування.
+                                </span>
+                            </li>
+                            <li><img src="img/icons/tick.png" alt="" class="lazy">
+                                <span><b>Програма під вас, а не ви під програму.</b> <br>
+                                    Ми не змушуємо вас вивчати те, що “потрібно за стандартом”.
+                                    Ви самі вирішуєте: хочете більше говорити? — говоримо. Боїтеся писати імейли? —
+                                    будемо
+                                    практикувати їх щотижня.
+                                    Ми просто даємо правильні інструменти. А ви будуєте свою англійську під себе.</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="list-and-img">
+                        <img src="img/hand-with-icon.png" alt="" class="lazy">
+                        <ul>
+                            <li><img src="img/icons/tick.png" alt="" class="lazy">
+                                <span><b>Навчання з теплом, не з тиском.</b> <br>
+                                    Без сорому, без “страшних вчителів”.
+                                    Ми створили атмосферу, де помилки — це не провал, а крок уперед.
+                                    Коли цікаво й комфортно — мозок запам’ятовує краще.
+                                </span>
+                            </li>
+                            <li><img src="img/icons/tick.png" alt="" class="lazy">
+                                <span><b>Повна свобода у виборі формату.</b> <br>
+                                    Займайтеся в зручний час, у зручному темпі та з тими викладачами, з якими вам легко.
+                                    <br>
+                                    👩‍🏫 Хочете українського викладача? Будь ласка. <br>
+                                    🗣 Хочете носія мови? Є! <br>
+                                    🔄 Хочете комбінувати — ми тільки “за”.</span>
+                            </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+            </div>
+            <img class="question-left fade-in lazy" src="img/question-left.png" alt="">
+            <img class="question-right lazy" src="img/question-right.png" alt="">
+        </div>
+        <div class="waves">
+            <!-- хвиля 1 -->
+            <svg class="wave1" viewBox="0 0 1200 140" preserveAspectRatio="none">
+                <path d="M0,30 
+             C150,60 300,0 450,30 
+             C600,60 750,0 900,30 
+             C1050,60 1200,0 1350,30 
+             L1350,120 L0,120 Z"></path>
+            </svg>
+
+            <!-- хвиля 2 -->
+            <svg class="wave2" viewBox="0 0 1200 130" preserveAspectRatio="none">
+                <path d="M0,30 
+             C150,60 300,0 450,30 
+             C600,60 750,0 900,30 
+             C1050,60 1200,0 1350,30 
+             L1350,120 L0,120 Z"></path>
+            </svg>
+
+            <!-- хвиля 3 -->
+            <svg class="wave3" viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M0,30 
+             C150,60 300,0 450,30 
+             C600,60 750,0 900,30 
+             C1050,60 1200,0 1350,30 
+             L1350,120 L0,120 Z"></path>
+            </svg>
+
+        </div>
+    </section>
+    <div class="user-buttons">
+        <div class="contact-buttons">
+            <button class="contact-us cta-button btn-pulse" id="contactBtn" aria-label="contacts"><i
+                    class="fa-solid fa-comment-dots"></i></button>
+            <a href="https://t.me/foxiedu" target="_blank" class="social-btn telegram"><i
+                    class="fa-brands fa-telegram"></i></a>
+            <a href="https://www.instagram.com/foxi_edu" target="_blank" class="social-btn instagram"><i
+                    class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@foxi.edu" target="_blank" class="social-btn tiktok"><i
+                    class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.linkedin.com/in/anastasiia-sukhorukova-067828242/" target="_blank"
+                class="social-btn linkedin"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://wa.me/message/ZNXQWTRZNYT5I1" target="_blank" class="social-btn whatsapp"><i
+                    class="fa-brands fa-whatsapp"></i></a>
+        </div>
+
+        <a href="#top" class="to-top"><button class="cta-button btn-pulse" aria-label="to top"><i
+                    class="fa-solid fa-turn-up"></i></button></a>
+    </div>
+    <section class="services-section" id="services">
+        <div class="container">
+            <h2>Послуги</h2>
+            <div class="services-wrapper fade-in">
+                <div class="services-grid">
+                    <div class="card bump-in">
+                        <div class="card-header">
+                            <span class="icon"><img src="img/icons/group.PNG" alt="" class="lazy"></span>
+                            <h3>Групові заняття</h3>
+                        </div>
+                        <p class="duration">Тривалість: 60-90 хвилин</p>
+                        <p class="description">
+                            Хочете як вивчати англійську, так і знайти друзів та однодумців? У міні-групах ми
+                            обговорюємо живі теми, вчимося дискутувати та спільно вирішувати завдання. Це не просто
+                            навчання — це мотивуюча спільнота.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">від 295 грн / урок</span>
+                            <!-- <i class="fa-solid fa-reply"></i> -->
+                             <img src="img/icons/ads-click.svg" class="icon-hover" alt="click">
+                        </div>
+                        <span class="button-wrapper">
+                            <ul>
+                                <li>Пакет 8 занять: <br><span class="new-price">2'799 грн/міс</span></li>
+                                <li>Пакет 16 занять: <br><span class="old-price">5'599</span> <span
+                                        class="new-price">5'399 грн / 2 міс</span> </li>
+                                <li>Пакет 24 заняття: <br><span class="old-price">8'399</span> <span
+                                        class="new-price">7'999 грн / 3 міс</span></li>
+                                <li>Пакет 50 занять: <br><span class="old-price">17'500</span> <span
+                                        class="new-price">14'750 грн / 6 міс</span></li>
+
+                            </ul>
+                            <button class="cta-button secondary-btn openModal" aria-label="group lessons" data-option="Групові заняття">Почати
+                                навчання</button>
+                        </span>
+                    </div>
+                    <div class="card bump-in">
+                        <div class="card-header">
+                            <span class="icon"><img src="img/icons/indiv.PNG" alt="" class="lazy"></span>
+                            <h3>Індивідуальні заняття</h3>
+                        </div>
+                        <p class="duration">Тривалість: 60-90 хвилин</p>
+                        <p class="description">
+                            Хочете розкачати англійську у своєму ритмі? Ми за гнучкість! Оберіть заняття з носієм
+                            мови, українським викладачем або комбінуйте. Ми підберемо кращий варіант для вас.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">від 520 грн / урок</span>
+                            <!-- <i class="fa-solid fa-reply"></i> -->
+                             <img src="img/icons/ads-click.svg" class="icon-hover" alt="click">
+                        </div>
+                        <span class="button-wrapper">
+                            <ul>
+                                <li>Пакет 8 занять: <br><span class="new-price">5'200 грн/міс</span></li>
+                                <li>Пакет 16 занять: <br><span class="old-price">10'400</span> <span
+                                        class="new-price">9'760 грн / 2 міс</span> </li>
+                                <li>Пакет 24 заняття: <br><span class="old-price">15'600</span> <span
+                                        class="new-price">13'260 грн / 3 міс</span></li>
+                                <li>Пакет 50 занять: <br><span class="old-price">32'500</span> <span
+                                        class="new-price">26'000 грн / 6 міс</span></li>
+
+                            </ul>
+                            <button class="cta-button secondary-btn openModal" aria-label="individual lessons"
+                                data-option="Індивідуальні заняття">Почати навчання</button>
+                        </span>
+                    </div>
+
+                    <div class="card bump-in">
+                        <div class="card-header">
+                            <span class="icon"><img src="img/icons/pair.PNG" alt="" class="lazy"></span>
+                            <h3>Парні заняття</h3>
+                        </div>
+                        <p class="duration">Тривалість: 60-90 хвилин</p>
+                        <p class="description">
+                            Треба більшої уваги та підтримки? Спробуйте парні заняття! Двоє студентів, більш інтимна
+                            атмосфера, діалоги, практичні ситуації та спільне зростання у мові.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">від 360 грн / урок</span>
+                            <!-- <i class="fa-solid fa-reply"></i> -->
+                             <img src="img/icons/ads-click.svg" class="icon-hover" alt="click">
+                        </div>
+                        <span class="button-wrapper">
+                            <ul>
+                                <li>Пакет 8 занять: <br><span class="new-price">3'600 грн/міс</span></li>
+                                <li>Пакет 16 занять: <br><span class="old-price">7'200</span> <span
+                                        class="new-price">6'840 грн / 2 міс</span> </li>
+                                <li>Пакет 24 заняття: <br><span class="old-price">10'800</span> <span
+                                        class="new-price">9'180 грн / 3 міс</span></li>
+                                <li>Пакет 50 занять: <br><span class="old-price">22'500</span> <span
+                                        class="new-price">18'000 грн / 6 міс</span></li>
+
+                            </ul>
+                            <button class="cta-button secondary-btn openModal" aria-label="pair lessons" data-option="Парні заняття">Почати
+                                навчання</button>
+                        </span>
+                    </div>
+
+                    <div class="card bump-in">
+                        <div class="card-header">
+                            <span class="icon"><img src="img/icons/corporate.PNG" alt="" class="lazy"></span>
+                            <h3>Корпоративна пропозиція</h3>
+                        </div>
+                        <p class="duration">Тривалість: 60-90 хвилин</p>
+                        <p class="description">
+                            Хочете підняти рівень англійської у команді та покращити комунікацію з іноземними
+                            партнерами? Foxi пропонує гнучкі програми для бізнесу та спільне зростання.
+                        </p>
+                        <div class="card-footer">
+                            <span class="price">Індивідуально</span>
+                            <!-- <i class="fa-solid fa-reply"></i> -->
+                             <img src="img/icons/ads-click.svg" class="icon-hover" alt="click">
+                        </div>
+                        <a href="img/Foxi-Business-offer-2025.pdf" target="_blank" rel="noopener noreferrer">
+                            <span class="button-wrapper">
+                                <button class="cta-button secondary-btn" aria-label="find more">Дізнатись більше</button>
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="special-offer-container">
+                <div class="special-offer fade-in">
+                    <div class="offer-text">
+                        <h3>Почни підготовку до НМТ</h3>
+                        <div class="offer-footer">
+                            <a href="pages/nmt.html"><button class="cta-button secondary-btn" aria-label="find more">Дізнатись
+                                    більше</button></a>
+                        </div>
+                    </div>
+                    <div class="img-container">
+                        <img src="img/nmt-foxi-1.png" alt="" class="lazy">
+                    </div>
+                </div>
+                <div class="special-offer fade-in">
+                    <div class="offer-text">
+                        <h3>Speaking Club </h3>
+                        <p>1 раз на тиждень, міні-група під ваш рівень </p> <br>
+                        <p><img src="img/icons/tick.png" alt="" class="lazy">Разово - 350 грн</p>
+                        <p><img src="img/icons/tick.png" alt="" class="lazy">4 заняття - 1'200 грн</p>
+                    </div>
+                    <img src="img/foxi-sticer-1.png" alt="" class="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="advantages-section" id="advantages">
+        <div class="default-wave"></div>
+        <!-- <div class="vertical-wave">
+            <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+                xmlns:svgjs="http://svgjs.dev/svgjs" version="1.1" viewBox="0 0 800 400">
+                <path
+                    d="M182.51121520996094,15.246636390686035C176.08370971679688,23.766815980275474,106.87592824300131,47.83258708318074,143.94618225097656,66.36771392822266C181.0164362589518,84.90284077326457,324.51420338948566,121.0762316385905,404.9327392578125,126.4573974609375C485.35127512613934,131.83856328328451,573.841552734375,95.06726582845052,626.4573974609375,98.65470886230469C679.0732421875,102.24215189615886,706.7264607747396,128.8490219116211,720.6278076171875,147.9820556640625C734.5291544596354,167.1150894165039,813.153970082601,198.65470377604166,709.865478515625,213.45291137695312C606.576986948649,228.2511189778646,208.52017847696942,219.73094177246094,100.89685821533203,236.77130126953125C-6.726462046305343,253.81166076660156,51.868455251057945,295.36622111002606,64.12555694580078,315.695068359375C76.38265864054362,336.02391560872394,119.28251775105795,361.2854919433594,174.43946838378906,358.744384765625C229.59641901652017,356.2032775878906,321.6741358439128,301.3452860514323,395.0672607421875,300.44842529296875C468.4603856404622,299.5515645345052,578.1763916015625,344.54408772786456,614.7982177734375,353.36322021484375"
+                    fill="none" stroke-width="25" stroke="hsl(0, 0%, 100%)" stroke-linecap="round" />
+                <defs>
+                    <linearGradient id="SvgjsLinearGradient1002" gradientTransform="rotate(21, 0.5, 0.5)">
+                        <stop stop-color="hsl(37, 99%, 67%)" offset="0" />
+                        <stop stop-color="hsl(316, 73%, 52%)" offset="1" />
+                    </linearGradient>
+                </defs>
+            </svg>
+        </div> -->
+        <div class="advantages-container">
+            <div class="advantages-text fade-in">
+                <h2>Переваги</h2>
+                <h3>Чим ми відрізняємось?</h3>
+            </div>
+
+            <div class="advantages-grid">
+                <div class="adv-card bump-in">
+                    <div class="adv-content">
+                        <div class="adv-info">
+                            <h3>ПІДХІД</h3>
+                            <p>
+                                - Ми не ламаємо через силу, а допомагаємо зняти страхи й блоки, щоб заговорити вільно.
+                                <br>
+                                - Уроки проходять не "сухо по книжці”, а з інтерактивом, іграми, платформою та
+                                підтримкою. <br>
+                                - Викладачі тут не просто "вчителі”, а друзі, які реально слухають і ведуть за руку до
+                                результату. <br>
+                            </p>
+                        </div>
+                        <span>Foxi Education</span>
+                    </div>
+                    <img src="img/emoji4.PNG" alt="icon" class="lazy">
+                </div>
+
+                <div class="adv-card bump-in">
+                    <div class="adv-content">
+                        <div class="adv-info">
+                            <h3>ДОСВІД</h3>
+                            <p>
+                                Вже другий рік поспіль, ми виграємо тендер на навчання 200 дітей. <br>
+                                За спиною співпраця з Міністерством Юстиції, Київською школою економіки , а ще малим та
+                                середнім бізнесом
+                                <br><br>
+                                Ми знаємо, як навчати в сучасних умовах, так ще й робити це ефективно і з любовʼю
+
+                            </p>
+                        </div>
+                        <span>Foxi Education</span>
+                    </div>
+                    <img src="img/emoji3.PNG" alt="icon" class="lazy">
+                </div>
+
+                <div class="adv-card bump-in">
+                    <div class="adv-content">
+                        <div class="adv-info">
+                            <h3>ПЛАТФОРМА</h3>
+                            <p>
+                                Ми працюємо за новими стандартами на інтерактивній платформі за власною методикою, що
+                                включає в себе не тільки матеріал англійської, але й елементи коучингу. Ти не просто
+                                вчиш мову — ти не здаєшся.
+                            </p>
+
+                        </div>
+
+                        <br>
+                        <span>Foxi Education</span>
+                    </div>
+                    <img src="img/emoji2.PNG" alt="icon" class="lazy">
+                </div>
+                <div class="adv-card bump-in">
+                    <div class="adv-content">
+                        <div class="adv-info">
+                            <h3>ПОВАГА</h3>
+                            <p>Ми з повагою відносимось до учня і до його темпу. Англійська має бути зрозумілою, цікавою
+                                і доступною.
+                                <br><br>
+                                І саме в такій атмосфері, з гумором, прікольними фішечками, твоїми інтересами,
+                                народжуються справжні результати, коли ти із задоволенням навчаєшся і розумієш кожну
+                                тему.
+
+                            </p>
+                        </div>
+                        <span>Foxi Education</span>
+                    </div>
+                    <img src="img/emoji1.PNG" alt="icon" class="lazy">
+                </div>
+                <div class="adv-card">
+                    <h3>Тільки погляньте як проходить навчання на нашій платформі:</h3><br>
+                    <video data-src="img/Нова_платформа_для_навчання_англійської.mp4" preload="none"
+                        poster="img/platform-video-preview.png" controls></video>
+                    <img src="img/emoji3.PNG" alt="icon" class="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="teachers">
+        <div class="teachers-bg"></div>
+
+        <div class="teachers-container fade-in">
+            <h2 class="teachers-title">
+                НАВЧАЙТЕСЬ У НАЙКРАЩИХ <br> ВИКЛАДАЧІВ АНГЛІЙСЬКОЇ
+            </h2>
+            <p class="teachers-subtitle">
+                Наші викладачі - це ніхто інші, як вірні друзі у шляху до вивчення мови, постійно вдосконалюють свої
+                навички та вміють перетворювати кожен урок на цікаву пригоду.
+            </p>
+
+            <div class="teachers-wrapper">
+                <div class="teacher-cards">
+                    <div class="teacher-card card-1 fade-in">
+                        <span>01</span>
+                        <p>У нас немає потоку кадрів - є спрацьована міцна команда професіоналів</p>
+                    </div>
+                    <div class="teacher-card card-2 fade-in">
+                        <span>02</span>
+                        <p>Регулярно підвищуємо навики викладання та кваліфікацію</p>
+                    </div>
+                    <div class="teacher-card card-3 fade-in">
+                        <span>03</span>
+                        <p>Підготовка до IELTS, TOEFL, Cambridge Exams</p>
+                    </div>
+                    <div class="teacher-card card-4 fade-in">
+                        <span>04</span>
+                        <p>Уроки англійською настільки ж комфортні, як з подругою вийти на каву</p>
+                    </div>
+                    <div class="teacher-card card-5 fade-in">
+                        <span>05</span>
+                        <p>Надихаємо студентів вірити у свій потенціал</p>
+                    </div>
+                    <div class="teacher-card card-6 fade-in">
+                        <span>06</span>
+                        <p>Проходимо тренінги від психологів, щоб розуміти особливості підходу до кожної людини</p>
+                    </div>
+                </div>
+
+                <div class="teachers-images">
+                    <img src="img/teachers-bg.PNG" alt="Teacher 1" class="lazy">
+                </div>
+            </div>
+
+            <a href="#" class="teachers-btn fade-in">ДІЗНАТИСЯ БІЛЬШЕ</a>
+        </div>
+    </section>
+
+    <section class="foxi-projects">
+        <div class="container">
+            <h1 class="section-title">Наші партнерства та досягнення</h1>
+
+            <div class="projects-wrapper">
+                <!-- Тендер -->
+                <div class="project-card large">
+                    <div class="project-bg"></div>
+                    <div class="project-content">
+                        <h3>Успішний тендер: “Англійська для 200 дітей”</h3>
+                        <p>Foxi двічі виграла тендер на навчання дітей у громадах — понад 200 учнів уже отримали шанс
+                            опанувати англійську. Ми створили адаптовану програму, яка поєднує гру,
+                            англійську і розвиток критичного мислення. 💫</p>
+                        <p class="result">Результат: понад 85% перейшли на новий рівень за 8 місяців.</p>
+                    </div>
+                    <video data-src="img/children-program-video.MOV" preload="none"
+                        poster="img/children-program-video-preview.png" controls=""
+                        src="img/children-program-video.MOV"></video>
+                </div>
+
+                <div class="projects-row">
+                    <!-- Мін’юст -->
+                    <div class="project-card">
+                        <h3>Міністерство юстиції України</h3>
+                        <p>Foxi проводить мовну підтримку для співробітників Мін’юсту. Ми допомагаємо підвищити
+                            комунікативні навички держслужбовців, що працюють із міжнародними партнерами.</p>
+                        <p class="result">👉 Результат: більше впевненості, більше діалогів, більше професійної
+                            англійської вже більше 2-х років.</p>
+                    </div>
+
+                    <!-- KSE -->
+                    <div class="project-card dark">
+                        <h3>Kyiv School of Economics (KSE)</h3>
+                        <p>
+                            Освітнє партнерство з KSE — доказ, що Foxi відповідає найвищим стандартам. <br>
+                            <a href="https://docs.google.com/document/d/128iV-t16yUfqOv94A7_HNbIhdEReSLU4-iJuivEfYvQ/edit?usp=sharing"
+                                target="_blank" rel="noopener noreferrer">
+                                Подяка за співпрацю від KSE
+                            </a>
+                        </p>
+                        <p class="result">👉 Результат: 90% учнів успішно здали ЄВІ.</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="subtitle"><b>Foxi — це школа, яка розуміє.</b>
+                Ми знаємо, як важко повірити у себе після сотень спроб “вивчити англійську”.
+                Тут немає тиску, є підтримка, гумор і результат.
+                Бо ти не просто вчиш слова — ти нарешті починаєш говорити собою.
+            </p>
+            <div class="button-wrapper">
+                <!-- <button id="open-modal-btn" class="primary-btn start-now">Розпочати навчання</button> -->
+                <button class="cta-button primary-btn openModal" aria-label="free lesson" data-option="Пробний урок">Хочу на пробний
+                    урок</button>
+                <button class="cta-button secondary-btn openModal" aria-label="free lesson" data-option="Безкоштовна консультація">Отримати
+                    консультацію</button>
+            </div>
+        </div>
+    </section>
+
+    <div class="faq-outer">
+        <section class="FAQ-section gradient-border" id="faq">
+            <div class="container">
+
+                <h2>Часті питання </h2>
+                <div class="faq-wrapper">
+                    <div class="accordion-container">
+                        <div class="left-faq">
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" class="accordion-checkbox"
+                                    name="accordion-1" id="cb1">
+                                <label for="cb1" class="tab__label">Як відбувається навчання? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>Навчання проходить на зручній інтерактивній платформі,
+                                        куди ми додаємо вас після узгодження всіх деталей.
+                                        Тривалість уроків також обирається вами і може бути 60 або 90 хвилин.
+                                        Перед початком занять ви встановлюєте свої цілі для вивчення, після чого
+                                        ми визначаємо ваш поточний рівень знань та розробляємо програму навчання
+                                        відповідно
+                                        до ваших потреб.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item secondary-btn">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb2">
+                                <label for="cb2" class="tab__label">Чи можливо змінити програму в середині курсу? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>Звісно, ми постійно адаптуємо програму навчання до вашого прогресу.
+                                        Якщо ви відчуваєте, що потребуєте змін, ми готові внести їх в процесі навчання,
+                                        щоб ви досягли найкращих результатів.</p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb3">
+                                <label for="cb3" class="tab__label">Якщо мені не подобається викладач? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Ваш комфорт – наш пріоритет. Якщо вам не подобається викладач, не соромтеся
+                                        повідомити
+                                        адміністратору, і ми знайдемо для вас підходящу заміну.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb4">
+                                <label for="cb4" class="tab__label">Я вчив/ла англійську в школі, але нічого не
+                                    пам’ятаю.
+                                    Мені реально почати з нуля? <i class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Абсолютно! Більшість наших студентів приходять саме з такого стану.
+                                        Ми вміємо м’яко “перезапустити” вашу англійську — без тиску, сорому і нудної
+                                        теорії.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb5">
+                                <label for="cb5" class="tab__label">Я соромлюсь говорити. Що як буду робити помилки? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Ми на вашому боці. У Foxi не сміються з помилок — ми їх любимо,
+                                        бо це найкращий спосіб навчання. Ми створюємо безпечну атмосферу,
+                                        де хочеться говорити, навіть якщо страшно.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb6">
+                                <label for="cb6" class="tab__label">Ви реально вчите говорити? Не буде знову тільки
+                                    граматика? <i class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Гарантуємо: у нас ви будете говорити з першого заняття.
+                                        Ми практикуємо speaking, слухаємо реальну мову, розбираємо живі діалоги та
+                                        проводимо speaking-клаби.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="right-faq">
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb7">
+                                <label for="cb7" class="tab__label">А який у вас рівень викладачів? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Наші викладачі мають понад 2000 годин досвіду, міжнародні
+                                        сертифікати та проходять внутрішнє навчання Foxi. А ще —
+                                        вони щиро люблять людей і знають, як надихнути.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item secondary-btn">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb8">
+                                <label for="cb8" class="tab__label">Я не знаю, з чого почати. Можна просто
+                                    поговорити? <i class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Звісно. Почнімо з безкоштовної консультації —
+                                        20 хвилин спокійної розмови з методистом, де ви все дізнаєтесь і відчуєте, чи
+                                        вам з нами по дорозі 💛
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb9">
+                                <label for="cb9" class="tab__label">Як будується програма? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Ми підлаштовуємо програму навчання індивідуально під ваш рівень,
+                                        ваші запити та особисті інтереси. Наприклад, якщо ви обираєте два
+                                        уроки на тиждень, один з них може бути спрямований на вивчення граматики,
+                                        а інший – на практику мовлення та розвиток навичок розуміння на слух.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb10">
+                                <label for="cb10" class="tab__label">Що таке мішаний підхід? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Мішаний підхід – це чудова можливість для студентів рівнів А2.
+                                        Під час мішаного підходу вам надається два викладачі: один з них україномовний
+                                        і пояснює граматичні аспекти, а інший – іноземний викладач, з яким ви
+                                        практикуєте навички розмовної мови.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb11">
+                                <label for="cb11" class="tab__label">За якими підручниками відбувається навчання? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Ми можемо пропонувати підручники на ваш вибір, але важливо зауважити, що наші
+                                        уроки відбуваються в
+                                        інтерактивному форматі та на інтерактивній платформі з використанням авторської
+                                        методики, і,
+                                        викладання матеріалу не обов’язково базується на підручниках.
+                                    </p>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <input type="checkbox" class="accordion-checkbox" name="accordion-1" id="cb12">
+                                <label for="cb12" class="tab__label">Що, якщо я захочу припинити навчання? <i
+                                        class="fa-solid fa-caret-up"></i></label>
+                                <div class="tab__content">
+                                    <p>
+                                        Ви можете припинити навчання в будь-який момент,
+                                        а також повернутися до нього за вашим бажанням. Для цього зв’яжіться з
+                                        адміністратором
+                                        і повідомте про свої наміри. Наша команда завжди готова підтримати ваші рішення.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+    <section class="review-section">
+        <div class="review-bg">
+            <div class="review-wrapper fade-in">
+                <h2 class="review-title">Відгуки наших студентів</h2>
+
+                <div class="review-cards">
+                    <div class="review-col col-1">
+                        <div class="review-card">
+                            <img src="img/reviews/rev0.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev1.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev2.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev3.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev4.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev5.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev6.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev7.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev8.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev9.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev10.jpg" alt="" class="lazy">
+                        </div>
+                    </div>
+                    <div class="review-col col-2">
+                        <div class="review-card">
+                            <img src="img/reviews/rev11.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev12.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev13.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev14.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev15.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev16.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev17.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev18.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev19.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev20.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev21.jpg" alt="" class="lazy">
+                        </div>
+                    </div>
+                    <div class="review-col col-3">
+                        <div class="review-card">
+                            <img src="img/reviews/rev22.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev23.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev24.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev25.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev26.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev27.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev28.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev29.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev30.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev31.jpg" alt="" class="lazy">
+                        </div>
+                        <div class="review-card">
+                            <img src="img/reviews/rev33.jpg" alt="" class="lazy">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="video-review-container fade-in">
+
+            <h2 class="video-review-title">Тільки погляньте, що кажуть наші студенти</h2>
+            <div class="slider-container">
+                <i id="left" class="fa-solid fa-angle-left"></i>
+                <div class="carousel">
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video class="custom-video" muted playsinline preload="none"
+                                data-src="img/video-rev/video-rev-1.mp4" poster="img/video-rev/thumbnail1.png">
+
+                            </video>
+                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video class="custom-video" muted playsinline preload="none"
+                                data-src="img/video-rev/video-rev-2-2.mp4" poster="img/video-rev/thumbnail2.png">
+
+                            </video>
+                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video class="custom-video" muted playsinline preload="none"
+                                data-src="img/video-rev/video-rev-2-1.mp4" poster="img/video-rev/thumbnail3.png">
+
+                            </video>
+                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video class="custom-video" muted playsinline preload="none"
+                                data-src="img/video-rev/video-rev-2-3.mp4" poster="img/video-rev/thumbnail4.png">
+
+                            </video>
+                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video class="custom-video" muted playsinline preload="none"
+                                data-src="img/video-rev/video-rev-3.MOV" poster="img/video-rev/thumbnail5.png">
+
+                            </video>
+                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video class="custom-video" muted playsinline preload="none"
+                                data-src="img/video-rev/video-rev-4.MOV" poster="img/video-rev/thumbnail6.png">
+
+                            </video>
+                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-container">
+                            <video class="custom-video" muted playsinline preload="none"
+                                data-src="img/video-rev/video-rev-5.MOV" poster="img/video-rev/thumbnail5.png">
+
+                            </video>
+                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
+                        </div>
+                    </div>
+                </div>
+                <i id="right" class="fa-solid fa-angle-right"></i>
+            </div>
+
+
+        </div>
+    </section>
+
+    <!-- <section class="third">
+        <h1>Hello World!</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, reprehenderit.</p>
+
+    </section>
+    <section class="second">
+        <h1>Hello World!</h1>
+        <p>This is a sample webpage with a gradient background.</p>
+
+    </section> -->
+
+    <footer class="footer fade-in">
+        <div class="footer-top">
+            <div class="logo-contact">
+                <img src="img/foxi-sticer-3.png" width="100" alt="Logo" class="logo" />
+                <p>contact@foxi.education</p>
+                <p>+38(073) 398-8175</p>
+            </div>
+
+            <nav class="footer-nav">
+                <a href="#about-us">Про&nbsp;нас</a>
+                <a href="#services">Послуги</a>
+                <a href="#advantages">Переваги</a>
+                <a href="#faq">Часті&nbsp;питання</a>
+                <a href="pages/certificates.html">Сертифікати</a>
+                <a href="pages/quizz.html">Пройти&nbsp;тест</a>
+            </nav>
+
+            <div class="social">
+                <a href="https://www.instagram.com/foxi_edu" target="_blank" class="cta-button">Instagram</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div class="legal-links">
+                <a href="pages/policy.html" target="_blank">Політика конфіденційності</a>
+                <a href="img/rules/Оферта FOXI.pdf" download>Оферта</a>
+                <a href="img/rules/Згода_на_обробку_персональних_даних_FOXI.pdf" download>Обробка даних</a>
+                <a href="pages/rules.html" target="_blank">Правила</a>
+            </div>
+            <p class="copyright">© 2025 Foxi — Усі права захищені.</p>
+        </div>
+    </footer>
+    <script src="script/script.js"></script>
+    <script src="script/slider.js"></script>
+</body>
+
+</html>

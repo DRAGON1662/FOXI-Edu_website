@@ -1,0 +1,563 @@
+/* ==== Advantages ==== */
+.vertical-wave {
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    max-height: 1300px;
+    top: 0;
+}
+
+.vertical-wave svg {
+    height: 120%;
+    width: 100%;
+    opacity: 0.5;
+    stroke: #ffffff33;
+    stroke-width: 18;
+    fill: transparent;
+}
+
+.default-wave {
+    position: absolute;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    /* max-height: 1300px; */
+    top: 0;
+    background: url("../img/default-wave.png") no-repeat center/cover;
+    background-position: center -300px;
+    opacity: 0.25;
+}
+
+.advantages-section {
+    width: 90%;
+    max-width: 1900px;
+    border-radius: 50px;
+    margin: 40px auto;
+    color: white;
+    background-image: url('../img/light-bg-image.png');
+    background-size: cover;
+    background-position: center center;
+    position: relative;
+    overflow: hidden;
+}
+
+.advantages-container {
+    width: 90%;
+    margin: 100px auto 40px;
+    position: relative;
+    z-index: 5;
+}
+
+.advantages-text {
+    margin-bottom: 40px;
+}
+
+.advantages-text h2 {
+    font-size: 48px;
+    text-align: center;
+    margin: 0;
+}
+
+.advantages-text h3 {
+    margin-bottom: 60px;
+    font-size: 22px;
+    text-align: center;
+    color: #ccc;
+    /* color: #fff; */
+    /* line-height: 1.5; */
+}
+
+.advantages-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.adv-card {
+    position: relative;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    flex: 1 1 calc(40% - 20px);
+    /* min-height: 180px; */
+    padding: 25px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-start;
+    transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.adv-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.5);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+.adv-content {
+    z-index: 2;
+    position: relative;
+}
+
+.adv-card h3 {
+    font-size: 1.3rem;
+    font-family: 'MontserratAlternate-Bold', sans-serif;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #1a2a4a;
+}
+
+.adv-card p {
+    width: 76%;
+    color: #1a2a4a;
+    font-size: 0.95rem;
+    margin-bottom: 12px;
+}
+
+.adv-card span {
+    font-size: 0.8rem;
+    color: #6b8fcf;
+}
+
+.adv-card:last-child {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    text-transform: uppercase;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.adv-card video {
+    max-width: 600px;
+    width: 80%;
+    border-radius: 16px;
+    box-shadow: 0 6px 24px rgba(139, 139, 139, 0.4);
+    z-index: 2;
+}
+
+.adv-card img {
+    position: absolute;
+    right: -20px;
+    bottom: -60px;
+    width: 260px;
+    opacity: 0.9;
+    z-index: 1;
+    pointer-events: none;
+    transition: transform 0.3s ease;
+}
+
+.adv-card:hover img {
+    transform: scale(1.05);
+}
+
+
+.teachers {
+    width: 100%;
+    max-width: 1900px;
+    margin: 0 auto;
+    position: relative;
+    padding: 0 0 100px;
+    overflow: hidden;
+}
+
+.teachers-bg {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    height: 100%;
+    background: url("../img/Foxi-default-1.png") no-repeat center/cover;
+    background-size: 60%;
+    background-position: center -100px;
+    z-index: 0;
+    opacity: 0.25;
+}
+
+.teachers-container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+}
+
+.teachers-title {
+    font-size: 42px;
+    font-weight: 800;
+    color: #0b2349;
+    text-transform: uppercase;
+}
+
+.teachers-subtitle {
+    margin: 15px auto 40px;
+    max-width: 650px;
+    font-size: 18px;
+    color: #3d4a63;
+}
+
+.teachers-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    flex-wrap: wrap;
+    height: 500px;
+}
+
+.teachers-images {
+    position: relative;
+    display: flex;
+    gap: 20px;
+}
+
+.teachers-images img {
+    width: 400px;
+    border-radius: 24px;
+    z-index: 1;
+}
+
+.teacher-cards {
+    position: absolute;
+    width: 100%;
+    max-width: 900px;
+    z-index: 5;
+}
+
+.teacher-card {
+    position: absolute;
+    /* From https://css.glass */
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 16px;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 18px 24px;
+    font-size: 15px;
+    width: 280px;
+    transition: transform 0.3s;
+    transform-origin: center center;
+}
+
+.teacher-card span {
+    display: inline-block;
+    background: #ffd84d;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    line-height: 40px;
+    font-weight: 700;
+    color: #0b2349;
+    margin-bottom: 10px;
+}
+
+/* Розташування карток */
+.card-1 {
+    bottom: 60px;
+    left: 40px;
+    transform: rotateZ(8deg) !important;
+}
+
+.card-2 {
+    top: -60px;
+    left: -50px;
+    transform: rotateZ(-4deg) !important;
+}
+
+.card-3 {
+    top: 80px;
+    left: 0px;
+    transform: rotateZ(6deg) !important;
+}
+
+.card-4 {
+    bottom: 30px;
+    right: -20px;
+    transform: rotateZ(-6deg) !important;
+}
+
+.card-5 {
+    top: 0;
+    right: -80px;
+    transform: rotateZ(4deg) !important;
+}
+
+.card-6 {
+    top: 130px;
+    right: -40px;
+    transform: rotateZ(-2deg) !important;
+}
+
+
+.teacher-card:hover {
+    transform: translateY(-6px) !important;
+}
+
+.teachers-btn {
+    margin-top: 80px;
+    display: inline-block;
+    border: 2px solid #0b2349;
+    padding: 14px 36px;
+    border-radius: 40px;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: #0b2349;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.teachers-btn:hover {
+    background: #0b2349;
+    color: #fff;
+}
+
+
+
+
+/* 🔹 Мобільна адаптація */
+@media screen and (max-width: 1500px) {
+    .adv-card p {
+        width: 64%;
+    }
+
+    .adv-card img {
+        opacity: 0.7;
+        right: -60px;
+    }
+}
+
+@media screen and (max-width: 1100px) {
+
+    .adv-card {
+        min-height: 200px;
+    }
+
+    .adv-content {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        height: 100%;
+    }
+
+    .adv-card p {
+        width: 80%;
+    }
+
+    .adv-card img {
+        width: 220px;
+        right: -60px;
+        bottom: -40px;
+    }
+
+    .teachers-bg {
+        background-position: center center;
+    }
+
+    .teacher-card {
+        backdrop-filter: blur(10px);
+    }
+
+    .teachers-wrapper {
+        height: 720px;
+    }
+
+    .card-1 {
+        bottom: 110px;
+        left: 90px;
+    }
+
+    .card-2 {
+        top: -110px;
+        left: 50px;
+    }
+
+    .card-3 {
+        top: 50px;
+        left: 50px;
+    }
+
+    .card-4 {
+        bottom: -155px;
+        right: 82px;
+    }
+
+    .card-5 {
+        top: 170px;
+        right: 60px;
+    }
+
+    .card-6 {
+        top: 290px;
+        right: 80px;
+    }
+
+    .teachers-images img {
+        margin-left: 40px;
+    }
+
+    .teachers-btn {
+        margin-top: 110px;
+    }
+}
+
+@media screen and (max-width: 800px) {
+    .default-wave {
+        background-position: center top;
+        background-size: 100%;
+    }
+
+    .advantages-section h2,
+    .teachers-title {
+        font-size: 36px;
+    }
+
+    .adv-card {
+        flex: 1 1 100%;
+        min-height: 0;
+    }
+
+    .teachers-bg {
+        background-size: 100%;
+        background-position: center bottom;
+    }
+
+    .teachers-wrapper {
+        /* height: 860px; */
+    }
+
+    .teacher-card {
+        background: rgba(255, 255, 255, 0.45);
+    }
+
+    .card-4 {
+        bottom: -305px;
+    }
+
+    .card-5 {
+        top: 320px;
+        right: 120px;
+    }
+
+    .card-6 {
+        top: 440px;
+        right: 80px;
+    }
+
+    .teachers-btn {
+        margin-top: 260px;
+    }
+}
+
+@media (max-width: 768px) {
+    .adv-card {
+        flex: 1 1 100%;
+        backdrop-filter: blur(10px);
+        background: rgba(255, 255, 255, 0.5);
+    }
+
+    .adv-card:hover {
+        background: rgba(255, 255, 255, 0.6);
+    }
+
+    .adv-card img {
+        width: 140px;
+        right: -10px;
+        bottom: -10px;
+    }
+
+    .teachers-images img {
+        margin-top: 160px;
+    }
+}
+
+@media screen and (max-width: 475px) {
+    .advantages-section {
+        width: 100%;
+    }
+
+    .teachers-bg {
+        background-size: 110%;
+        background-position: center center;
+    }
+
+    .teachers-wrapper {
+        height: 600px;
+    }
+
+    .teachers-images img {
+        width: 300px;
+        margin-left: 0;
+        margin-top: 250px;
+    }
+
+    .teacher-card {
+        width: 68%;
+        font-size: 13px;
+        padding: 14px 20px;
+    }
+
+    .card-1 {
+        bottom: 200px;
+        left: 50%;
+        transform: translateX(-50%) rotateZ(4deg) !important;
+    }
+
+    .card-2 {
+        top: -190px;
+        left: 50%;
+        transform: translateX(-50%) rotateZ(-2deg) !important;
+    }
+
+    .card-3 {
+        top: -65px;
+        left: 50%;
+        transform: translateX(-50%) rotateZ(4deg) !important;
+    }
+
+    .card-4 {
+        bottom: -370px;
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%) rotateZ(-4deg) !important;
+    }
+
+    .card-5 {
+        top: 375px;
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%) rotateZ(2deg) !important;
+    }
+
+    .card-6 {
+        top: 480px;
+        right: auto;
+        left: 50%;
+        transform: translateX(-50%) rotateZ(-2deg) !important;
+    }
+
+    .teachers-btn {
+        margin-top: 330px;
+        padding: 12px 28px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .teacher-card {
+        width: 240px;
+    }
+
+    .teachers-images img {
+        width: 250px;
+    }
+
+    .adv-card video {
+        width: 100%;
+    }
+}
