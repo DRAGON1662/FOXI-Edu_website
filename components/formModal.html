@@ -1,0 +1,30 @@
+<div id="loginModal" class="modal" style="display: none;">
+  <div class="modal-content">
+    <div class="modal-wave"></div>
+    <span class="close"><i class="fa-solid fa-circle-xmark"></i></span>
+    <div class="login-box">
+      <h2>Запишіться на пробний урок з англійської мови БЕЗКОШТОВНО!</h2>
+
+      <form id="modal-form">
+        <input type="text" name="sender_name" placeholder="Ім’я" required>
+        <input type="email" name="sender_email" placeholder="Email" required>
+        <input type="tel" id="phone" name="sender_tel" placeholder="Ваш телефон (068...)" required>
+        <select name="service" id="service-select" required>
+          <option value="" disabled selected>Оберіть варіант</option>
+          <option value="Безкоштовна консультація">Безкоштовна консультація</option>
+          <option value="Пробний урок">Пробний урок</option>
+          <option value="Індивідуальні заняття">Індивідуальні заняття</option>
+          <option value="Групові заняття">Групові заняття</option>
+          <option value="Парні заняття">Парні заняття</option>
+          <option value="Корпоративні заняття">Корпоративні заняття</option>
+          <option value="НМТ">Підготовка до НМТ</option>
+          <option value="SpeakingClub">Speaking Club</option>
+        </select>
+        <textarea name="message" placeholder="Коментар:" rows="3"></textarea>
+        <button type="submit" aria-label="send form">Відправити</button>
+        <p class="privacy">Відправляючи форму, я даю згоду на обробку персональних даних</p>
+      </form>
+      <div id="form-response"></div>
+    </div>
+  </div>
+</div>

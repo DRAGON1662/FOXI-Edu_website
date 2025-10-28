@@ -18,16 +18,11 @@
     margin: 100px auto 40px;
     color: white;
     background-image: url('../img/light-bg-nmt.png');
+    background-size: cover;
     position: relative;
     overflow: hidden;
 }
-/* .nmt-section::before{
-    content: '';
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(to top, rgb(251, 120, 48, 0.3), rgba(0, 0, 0, 0));
-    z-index: 1;
-} */
+
 
 .nmt-container {
     width: 90%;

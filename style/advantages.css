@@ -310,6 +310,8 @@
     color: #0b2349;
     text-decoration: none;
     transition: background 0.3s;
+    opacity: 0 !important;
+    pointer-events: none;
 }
 
 .teachers-btn:hover {
@@ -425,10 +427,6 @@
     .teachers-bg {
         background-size: 100%;
         background-position: center bottom;
-    }
-
-    .teachers-wrapper {
-        /* height: 860px; */
     }
 
     .teacher-card {

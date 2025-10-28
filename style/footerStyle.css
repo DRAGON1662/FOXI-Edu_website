@@ -25,7 +25,23 @@
     margin: 5px 0;
     font-size: 0.95rem;
 }
-.footer-nav{
+
+.logo-contact a {
+    color: #997ADA;
+    text-decoration: none;
+    margin: 0 5px;
+    transition: color 0.3s ease;
+}
+
+.logo-contact a:hover,
+.logo-contact a:hover i {
+    color: #735ca3;
+}
+.logo-contact i{
+    color: #333;
+    transition: color 0.3s ease;
+}
+.footer-nav {
     margin-top: 10px;
 }
 
@@ -41,26 +57,27 @@
 
 .footer-nav a::after,
 .legal-links a::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: 0;
-  transform: translateX(-50%);
-  width: 0%;
-  height: 3px;
-  background: linear-gradient(90deg, #97CBEB, #997ADA);
-  transition: width 0.3s ease;
-  border-radius: 2px;
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 0;
+    transform: translateX(-50%);
+    width: 0%;
+    height: 3px;
+    background: linear-gradient(90deg, #97CBEB, #997ADA);
+    transition: width 0.3s ease;
+    border-radius: 2px;
 }
+
 .footer-nav a:hover,
 .legal-links a:hover {
-  color: #668DC6;
-  transform: scale(1.05);
+    color: #668DC6;
+    transform: scale(1.05);
 }
 
 .footer-nav a:hover:after,
 .legal-links a:hover::after {
-  width: 80%;
+    width: 80%;
 }
 
 
@@ -88,6 +105,27 @@
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: center;
+}
+
+.copyright {
+    text-align: right;
+}
+
+.copyright a {
+    color: #997ADA;
+    font-size: 14px;
+    display: inline-block;
+    margin-top: 10px;
+    transition: color 0.3s ease;
+}
+
+.copyright a:hover,
+.copyright a:hover i{
+    color: #735ca3;
+}
+.copyright i{
+    color: #333;
+    transition: color 0.3s ease;
 }
 
 .legal-links {

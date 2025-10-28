@@ -126,10 +126,6 @@
         transition: all 0.3s cubic-bezier(0.6, 0.4, 0, 1);
     }
 
-    .card span.button-wrapper ul {
-        /* list-style-type: none; */
-    }
-
     .card span.button-wrapper ul li {
         color: #000;
         font-size: 17px;
@@ -268,6 +264,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    margin-top: 20px;
 }
 
 @media screen and (max-width: 1100px) {

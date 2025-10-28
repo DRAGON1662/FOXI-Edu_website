@@ -12,8 +12,8 @@
     <link rel="stylesheet" href="../style/fonts.css">
 
     <!-- Секції -->
-    <link rel="stylesheet" href="../style/hero.css">
     <link rel="stylesheet" href="../style/headerStyle.css">
+    <link rel="stylesheet" href="../style/formModal.css">
     <link rel="stylesheet" href="../style/nmt.css">
     <link rel="stylesheet" href="../style/footerStyle.css">
 
@@ -201,79 +201,9 @@
         </div>
     </div>
     <header class="header">
-        <div class="header-container">
-            <div class="logo">
-                <a href="../index.html">
-                    <img src="../img/Foxi-logo-1.png" alt="">
-                </a>
 
-            </div>
-            <nav class="desktop-nav">
-                <a href="../index.html#about-us">Про&nbsp;нас</a>
-                <a href="../index.html#services">Послуги</a>
-                <a href="../index.html#advantages">Переваги</a>
-                <a href="../index.html#faq">Часті&nbsp;питання</a>
-                <a href="#">Сертифікати</a>
-                <a href="#">Тест</a>
-            </nav>
-            <div class="mobile-nav">
-                <button class="mobile-cta-button btn-pulse openModal" data-option="">
-                    <!-- <span class="sparkle-icon">✨</span> -->
-                    Почни вже зараз
-                </button>
-                <div class="button-container">
-                    <button class="cta-button btn-pulse openModal" data-option="">
-                        <!-- <span class="sparkle-icon">✨</span> -->
-                        Почни вже зараз
-                    </button>
-                    <button class="hamburger" id="hamburger-btn">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                </div>
-            </div>
-        </div>
-        <div class="mobile-menu" id="mobile-menu">
-            <a href="../index.html#about-us">Про нас</a>
-            <a href="../index.html#services">Послуги</a>
-            <a href="../index.html#advantages">Переваги</a>
-            <a href="../index.html#faq">Часті питання</a>
-            <a href="certificates.html">Сертифікати</a>
-            <a href="quizz.html">Пройти тест</a>
-        </div>
     </header>
-    <div id="loginModal" class="modal">
-        <div class="modal-content">
-            <div class="modal-wave"></div>
-            <span class="close"><i class="fa-solid fa-circle-xmark"></i></span>
-            <div class="login-box">
-                <h2>Запишіться на пробний урок з англійської мови БЕЗКОШТОВНО!</h2>
-
-                <form id="modal-form">
-                    <input type="text" name="sender_name" placeholder="Ім’я" required>
-                    <input type="email" name="sender_email" placeholder="Email" required>
-                    <input type="tel" id="phone" name="sender_tel" placeholder="Ваш телефон (068...)"
-                        pattern="\(\d{3}\)\s\d{3}-\d{4}" required>
-                    <select name="service" id="service-select" required>
-                        <option value="" disabled selected>Оберіть варіант</option>
-                        <option value="Безкоштовна консультація">Безкоштовна консультація</option>
-                        <option value="Пробний урок">Пробний урок</option>
-                        <option value="НМТ">Підготовка до НМТ</option>
-                        <option value="Індивідуальні заняття">Індивідуальні заняття</option>
-                        <option value="Групові заняття">Групові заняття</option>
-                        <option value="Парні заняття">Парні заняття</option>
-                        <option value="Корпоративні заняття">Корпоративні заняття</option>
-                    </select>
-                    <textarea name="message" placeholder="Коментар:" rows="3"></textarea>
-                    <button type="submit">Відправити</button>
-                    <p class="privacy">Відправляючи форму, я даю згоду на обробку персональних даних</p>
-                </form>
-                <!-- Повідомлення з форми -->
-                <div id="form-response"></div>
-            </div>
-        </div>
-    </div>
+    
     <main>
         <section class="nmt-section" id="nmt">
             <div class="default-wave"></div>
@@ -370,39 +300,13 @@
         </section>
     </main>
     <footer class="footer fade-in">
-        <div class="footer-top">
-            <div class="logo-contact">
-                <img src="../img/foxi-sticer-3.png" width="100" alt="Logo" class="logo" />
-                <p>contact@foxi.education</p>
-                <p>+38(073) 398-8175</p>
-            </div>
-
-            <nav class="footer-nav">
-                <a href="../index.html#about-us">Про&nbsp;нас</a>
-                <a href="../index.html#services">Послуги</a>
-                <a href="../index.html#advantages">Переваги</a>
-                <a href="../index.html#faq">Часті&nbsp;питання</a>
-                <a href="certificates.html">Сертифікати</a>
-                <a href="quizz.html">Пройти&nbsp;тест</a>
-            </nav>
-
-            <div class="social">
-                <a href="https://www.instagram.com/foxi_edu" target="_blank" class="cta-button">Instagram</a>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <div class="legal-links">
-                <a href="policy.html" target="_blank">Політика конфіденційності</a>
-                <a href="../img/rules/Оферта FOXI.pdf" download>Оферта</a>
-                <a href="../img/rules/Згода_на_обробку_персональних_даних_FOXI.pdf" download>Обробка даних</a>
-                <a href="rules.html" target="_blank">Правила</a>
-            </div>
-            <p class="copyright">© 2025 Foxi — Усі права захищені.</p>
-        </div>
+        
     </footer>
 
+    <script src="../script/headerFooter.js"></script>
+    <script src="../script/formModal.js"></script>
     <script src="../script/script.js"></script>
+
 </body>
 
 </html>

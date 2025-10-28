@@ -114,92 +114,12 @@ document.addEventListener("DOMContentLoaded", () => {
         scrollTimeout = setTimeout(() => { }, 100);
     });
 
-    // Mobile menu toggle
-    const hamburgerBtn = document.getElementById("hamburger-btn");
-    const mobileMenu = document.getElementById("mobile-menu");
-    if (hamburgerBtn && mobileMenu) {
-        hamburgerBtn.addEventListener("click", function () {
-            mobileMenu.classList.toggle("open");
-            hamburgerBtn.classList.toggle("open");
-            document.body.classList.toggle("menu-open");
-        });
-        mobileMenu.addEventListener("click", function () {
-            mobileMenu.classList.remove("open");
-            hamburgerBtn.classList.remove("open");
-            document.body.classList.remove("menu-open");
-        });
-    }
 
 
-    // Modal functionality
-    // phone mask in input
-    if (document.getElementById('phone')) {
-        document.getElementById('phone').addEventListener('input', function (e) {
-            var x = e.target.value.replace(/\D/g, '').match(/(\d{0,3})(\d{0,3})(\d{0,4})/);
-            e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
-        });
-    }
-    const modal = document.getElementById('loginModal');
-    const openBtn = document.querySelectorAll('.openModal');
-    const selectField = document.getElementById("service-select");
-    const closeBtn = document.querySelector('.close');
-    const form = document.getElementById("modal-form");
-    const successMessage = document.getElementById("form-response");
 
-    openBtn.forEach(btn => {
-        btn.addEventListener('click', () => {
-            const option = btn.getAttribute("data-option");
-            selectField.value = option; // вибирає потрібний варіант
-            modal.style.display = 'flex';
-            document.body.style.overflow = 'hidden'; // вимикаємо скрол
-            successMessage.style.display = "none";
-            form.style.display = "flex";
-        });
-    });
-
-    // Закриття
-    closeBtn.addEventListener("click", closeModal);
-
-    window.addEventListener("click", e => { if (e.target === modal) closeModal(); });
-
-    function closeModal() {
-        modal.style.display = "none";
-        document.body.style.overflow = "";
-    }
-
-    // Імітація надсилання форми
-    form.addEventListener("submit", e => {
-        e.preventDefault();
-
-        const formData = new FormData(form);
-
-        fetch("/temp-to-remove-later/php/send_form.php", {                    //  <---- вказати шлях /php/send_form.php
-            method: "POST",
-            body: formData
-        })
-            .then(response => response.text())
-            .then(data => {
-                // Показуємо повідомлення у #form-response
-                successMessage.innerHTML = data;
-                successMessage.style.display = "block";
-
-                // Очищуємо форму
-                form.reset();
-
-                // Закриваємо модалку через таймер
-                setTimeout(() => {
-                    successMessage.style.display = "none";  // ховаємо повідомлення
-                    successMessage.innerHTML = "";          // очищаємо текст
-                    form.style.display = "block";          // якщо потрібно, показуємо форму знову
-                    closeModal();                           // функція закриття модалки
-                }, 5000);
-            })
-            .catch(error => {
-                successMessage.innerHTML = "Сталася помилка. Спробуйте ще раз.";
-                successMessage.style.display = "block";
-                console.error(error);
-            });
-    });
+    // В копірайт вставляємо поточний рік
+    const yearCopy = document.getElementById("year");
+    if(yearCopy) {yearCopy.textContent = new Date().getFullYear();}
 
 
     // FAQ accordion

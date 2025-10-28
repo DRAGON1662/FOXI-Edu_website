@@ -4,7 +4,8 @@ main{
     min-height: 70vh;
     display: flex;
     justify-content: center;
-    align-items: center;
+    /* align-items: center; */
+    padding-top: 110px;
 }
 .quiz-container {
     background: #fff;
@@ -12,7 +13,8 @@ main{
     box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08);
     width: 90%;
     max-width: 800px;
-    margin: 140px auto 0;
+    max-height: 465px;
+    margin: 0 auto;
     padding: 40px;
     display: flex;
     flex-direction: column;
@@ -125,7 +127,7 @@ main{
 
 #timerBox {
   position: fixed;
-  bottom: 10px;
+  bottom: 35px;
   left: 20px;
   background: linear-gradient(135deg, #ff8a00, #e52e71);
   color: white;

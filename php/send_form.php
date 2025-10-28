@@ -1,5 +1,5 @@
 <?php
-$to = "jura.fostyak@gmail.com";
+$to = "jura.fostyak@gmail.com, Foxi.edu.ukraine@gmail.com";
 
 if ($_SERVER["REQUEST_METHOD"] === "POST") {
 
@@ -22,7 +22,7 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     }
 
     $subject = "Нова заявка з сайту Foxi";
-    $logo_url = "https://optimpalyvo.com.ua/temp-to-remove-later/img/Foxi-logo-1.png"; // <- ваш логотип
+    $logo_url = "https://optimpalyvo.com.ua/temp-to-remove-later/img/Foxi-logo-1.png";
     $intro_text = "Надійшла нова заявка з форми на сайті Foxi. Нижче деталі:";
 
     $htmlContent = "
@@ -34,9 +34,9 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
             body { font-family: Arial, sans-serif; background-color: #f9f9f9; padding: 20px; }
             .container { background-color: #ffffff; padding: 20px; border-radius: 8px; }
             .logo { max-width: 200px; margin-bottom: 20px; }
-            table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+            table { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 16px }
             th, td { padding: 10px; border: 1px solid #dddddd; text-align: left; }
-            th { background-color: #f2f2f2; }
+            th { background-color: #f2f2f2; width: 30%;  }
         </style>
     </head>
     <body>
@@ -55,10 +55,14 @@ if ($_SERVER["REQUEST_METHOD"] === "POST") {
     </html>
     ";
 
+    // 🔹 ВАЖЛИВІ ЗАГОЛОВКИ для антисспаму
+    $domain = $_SERVER['SERVER_NAME'] ?? 'foxi.com.ua'; // автоматично підтягує домен сайту
     $headers = "MIME-Version: 1.0" . "\r\n";
-    $headers .= "Content-type:text/html;charset=UTF-8" . "\r\n";
-    $headers .= "From: $name <$email>" . "\r\n";
+    $headers .= "Content-type: text/html; charset=UTF-8" . "\r\n";
+    $headers .= "From: Foxi Education <no-reply@$domain>" . "\r\n";
     $headers .= "Reply-To: $email" . "\r\n";
+    $headers .= "Return-Path: no-reply@$domain" . "\r\n";
+    $headers .= "List-Unsubscribe: <mailto:no-reply@$domain?subject=unsubscribe>" . "\r\n";
 
     if (mail($to, $subject, $htmlContent, $headers)) {
         echo "Дякуємо! Ваша заявка надіслана.";

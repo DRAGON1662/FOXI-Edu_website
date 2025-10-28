@@ -13,6 +13,7 @@
     <!-- Секції -->
     <link rel="stylesheet" href="style/headerStyle.css">
     <link rel="stylesheet" href="style/hero.css">
+    <link rel="stylesheet" href="style/formModal.css">
     <link rel="stylesheet" href="style/about.css">
     <link rel="stylesheet" href="style/services.css">
     <link rel="stylesheet" href="style/advantages.css">
@@ -209,47 +210,7 @@
 
     </div>
     <header class="header">
-        <div class="header-container">
-            <div class="logo">
-                <a href="index.html">
-                    <img src="img/Foxi-logo-1.png" alt="">
-                </a>
-
-            </div>
-            <nav class="desktop-nav">
-                <a href="#about-us">Про нас</a>
-                <a href="#services">Послуги</a>
-                <a href="#advantages">Переваги</a>
-                <a href="#faq">Часті питання</a>
-                <a href="pages/certificates.html">Сертифікати</a>
-                <a href="pages/quizz.html">Тест</a>
-            </nav>
-            <div class="mobile-nav">
-                <button class="mobile-cta-button btn-pulse openModal" aria-label="start now" data-option="">
-                    <!-- <span class="sparkle-icon">✨</span> -->
-                    Почни вже зараз
-                </button>
-                <div class="button-container">
-                    <button class="cta-button btn-pulse openModal" aria-label="start now" data-option="">
-                        <!-- <span class="sparkle-icon">✨</span> -->
-                        Почни вже зараз
-                    </button>
-                    <button class="hamburger" id="hamburger-btn" aria-label="mobile menu">
-                        <span></span>
-                        <span></span>
-                        <span></span>
-                    </button>
-                </div>
-            </div>
-        </div>
-        <div class="mobile-menu" id="mobile-menu">
-            <a href="#about-us">Про нас</a>
-            <a href="#services">Послуги</a>
-            <a href="#advantages">Переваги</a>
-            <a href="#faq">Часті питання</a>
-            <a href="pages/certificates.html">Сертифікати</a>
-            <a href="pages/quizz.html">Пройти тест</a>
-        </div>
+        
     </header>
     <section class="hero-section" id="top">
 
@@ -304,7 +265,7 @@
         </div>
 
     </section>
-    <div id="loginModal" class="modal">
+    <!-- <div id="loginModal" class="modal">
         <div class="modal-content">
             <div class="modal-wave"></div>
             <span class="close"><i class="fa-solid fa-circle-xmark"></i></span>
@@ -329,11 +290,11 @@
                     <button type="submit" aria-label="send form">Відправити</button>
                     <p class="privacy">Відправляючи форму, я даю згоду на обробку персональних даних</p>
                 </form>
-                <!-- Повідомлення з форми -->
                 <div id="form-response"></div>
             </div>
         </div>
-    </div>
+    </div> -->
+    
     <section class="about-us" id="about-us">
         <div class="container">
             <h2>Чому саме Foxi?</h2>
@@ -629,6 +590,9 @@
                         <p>1 раз на тиждень, міні-група під ваш рівень </p> <br>
                         <p><img src="img/icons/tick.png" alt="" class="lazy">Разово - 350 грн</p>
                         <p><img src="img/icons/tick.png" alt="" class="lazy">4 заняття - 1'200 грн</p>
+                        <div class="offer-footer">
+                            <button class="cta-button secondary-btn openModal" data-option="SpeakingClub" aria-label="find more">Хочу записатись</button>
+                        </div>
                     </div>
                     <img src="img/foxi-sticer-1.png" alt="" class="lazy">
                 </div>
@@ -1152,24 +1116,7 @@
                             <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
                         </div>
                     </div>
-                    <div class="video-card">
-                        <div class="video-container">
-                            <video class="custom-video" muted playsinline preload="none"
-                                data-src="img/video-rev/video-rev-2-1.mp4" poster="img/video-rev/thumbnail3.png">
-
-                            </video>
-                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
-                        </div>
-                    </div>
-                    <div class="video-card">
-                        <div class="video-container">
-                            <video class="custom-video" muted playsinline preload="none"
-                                data-src="img/video-rev/video-rev-2-3.mp4" poster="img/video-rev/thumbnail4.png">
-
-                            </video>
-                            <button class="play-pause-btn"><i class="fa-solid fa-play"></i></button>
-                        </div>
-                    </div>
+                    
                     <div class="video-card">
                         <div class="video-container">
                             <video class="custom-video" muted playsinline preload="none"
@@ -1205,49 +1152,12 @@
         </div>
     </section>
 
-    <!-- <section class="third">
-        <h1>Hello World!</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ad, reprehenderit.</p>
-
-    </section>
-    <section class="second">
-        <h1>Hello World!</h1>
-        <p>This is a sample webpage with a gradient background.</p>
-
-    </section> -->
-
     <footer class="footer fade-in">
-        <div class="footer-top">
-            <div class="logo-contact">
-                <img src="img/foxi-sticer-3.png" width="100" alt="Logo" class="logo" />
-                <p>contact@foxi.education</p>
-                <p>+38(073) 398-8175</p>
-            </div>
-
-            <nav class="footer-nav">
-                <a href="#about-us">Про&nbsp;нас</a>
-                <a href="#services">Послуги</a>
-                <a href="#advantages">Переваги</a>
-                <a href="#faq">Часті&nbsp;питання</a>
-                <a href="pages/certificates.html">Сертифікати</a>
-                <a href="pages/quizz.html">Пройти&nbsp;тест</a>
-            </nav>
-
-            <div class="social">
-                <a href="https://www.instagram.com/foxi_edu" target="_blank" class="cta-button">Instagram</a>
-            </div>
-        </div>
-
-        <div class="footer-bottom">
-            <div class="legal-links">
-                <a href="pages/policy.html" target="_blank">Політика конфіденційності</a>
-                <a href="img/rules/Оферта FOXI.pdf" download>Оферта</a>
-                <a href="img/rules/Згода_на_обробку_персональних_даних_FOXI.pdf" download>Обробка даних</a>
-                <a href="pages/rules.html" target="_blank">Правила</a>
-            </div>
-            <p class="copyright">© 2025 Foxi — Усі права захищені.</p>
-        </div>
+        
     </footer>
+
+    <script src="script/headerFooter.js"></script>
+    <script src="script/formModal.js"></script>
     <script src="script/script.js"></script>
     <script src="script/slider.js"></script>
 </body>

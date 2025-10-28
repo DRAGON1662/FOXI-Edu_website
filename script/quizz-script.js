@@ -67,12 +67,12 @@ const quizzes = {
         { q: "The film ____ by millions of people.", options: ["saw", "has seen", "was seen", "seen", "Я не знаю"], correct: 2 },
         { q: "Let’s go out, ____?", options: ["will we", "shall we", "do we", "won’t we", "Я не знаю"], correct: 1 },
         { q: "I’d rather ____ at home tonight.", options: ["stay", "to stay", "staying", "stayed", "Я не знаю"], correct: 0 },
-        { q: "Last weekend I visited my friend in the countryside. What was the weekend like?", options: ["Noisy and stressful", "Busy and tiring", "Quiet and peaceful", "Boring", "Я не знаю"], correct: 2 },
+        { q: "Last weekend I visited my friend in the countryside. We had some tea and a nice walk in the forest. I felt so relaxed. What was the weekend like?", options: ["Noisy and stressful", "Busy and tiring", "Quiet and peaceful", "Boring", "Я не знаю"], correct: 2 },
         { q: "Maria usually takes the bus to work, but today she’s driving because it is cold and raining. Why is Maria driving?", options: ["She likes driving", "The bus is late", "The weather is bad", "She lost her ticket", "Я не знаю"], correct: 2 },
         { q: "Tom has lived in Canada for ten years. He moved there when he was twenty. How old is Tom now?", options: ["20", "25", "30", "35", "Я не знаю"], correct: 2 },
         { q: "When we arrived, the waiter had already closed the restaurant. What happened first?", options: ["They arrived", "The restaurant closed", "They ate dinner", "They left", "Я не знаю"], correct: 1 },
         { q: "I’ve never been to Japan, but I’d love to go one day. Has the speaker visited Japan?", options: ["No", "Yes", "Maybe", "Not sure", "Я не знаю"], correct: 0 },
-        { q: "London is one of the most visited cities in the world. What attracts people to London?", options: ["Its beaches", "Its history", "Its mountains", "Its weather", "Я не знаю"], correct: 1 },
+        { q: "London is one of the most visited cities in the world. There are a lot of museums and ancient places to visit. What attracts people to London?", options: ["Its beaches", "Its history", "Its mountains", "Its weather", "Я не знаю"], correct: 1 },
         { q: "Anna didn’t go to work yesterday because she was ill. Why did Anna stay at home?", options: ["She was busy", "She was tired", "She was sick", "She had a day off", "Я не знаю"], correct: 2 },
         { q: "When I got home, my sister had already cooked dinner. What happened first?", options: ["I got home", "My sister cooked dinner", "At the same time", "We ate dinner", "Я не знаю"], correct: 1 },
         { q: "He was sitting with a book, when the phone rang. What was he doing before the phone rang?", options: ["Sleeping", "Reading", "Cooking", "Talking", "Я не знаю"], correct: 1 },
@@ -113,6 +113,7 @@ function selectQuiz(type) {
             e.target.value = !x[2] ? x[1] : '(' + x[1] + ') ' + x[2] + (x[3] ? '-' + x[3] : '');
         });
     }
+    
 }
 const questionCounter = document.createElement("div");
 questionCounter.id = "questionCounter";
@@ -192,7 +193,7 @@ function showQuestion() {
         return;
     }
 
-    const q = selectedQuiz[currentQuestion]; // ✅ тут має бути валідний об'єкт
+    const q = selectedQuiz[currentQuestion]; 
     questionText.textContent = q.q;
     answersList.innerHTML = "";
 
@@ -237,7 +238,7 @@ const resultTexts = {
                 Ти вже розумієш прості слова, кольори й предмети. Далі тебе чекають ігри, пісні та веселі історії, щоб навчання було легким і радісним.</p>
                 <p>👉 <b>Рекомендуємо:</b> Foxi L1 — English Starters (Pre-A1)</p>
                 <p>🎯 <b>Мета:</b> навчитися розуміти прості інструкції, читати та говорити базові фрази.</p>
-                <button class="cta-button" data-option="kids-L1">✨ Записатись на курс Foxi L1</button>
+                <button class="cta-button openModal" data-option="kids-L1">✨ Записатись на курс Foxi L1</button>
             `
         },
         {
@@ -248,7 +249,7 @@ const resultTexts = {
                 Можеш розповісти про себе, родину, школу та улюблені ігри. Час навчитися говорити ще впевненіше й складати повні речення.</p>
                 <p>👉 <b>Рекомендуємо:</b> Foxi L2 — English Movers (A1)</p>
                 <p>🎯 <b>Мета:</b> розвиток словника, правильна вимова, перші тексти.</p>
-                <button class="cta-button" data-option="kids-L2">🚀 Записатись на курс Foxi L2</button>
+                <button class="cta-button openModal" data-option="kids-L2">🚀 Записатись на курс Foxi L2</button>
             `
         },
         {
@@ -259,7 +260,7 @@ const resultTexts = {
                 Ти можеш описати події, писати прості історії й розумієш тексти без допомоги. Попереду — ще більше пригод англійською.</p>
                 <p>👉 <b>Рекомендуємо:</b> Foxi L3 — English Flyers (A2)</p>
                 <p>🎯 <b>Мета:</b> вільно розмовляти про щоденні теми, використовувати минулий і теперішній часи.</p>
-                <button class="cta-button" data-option="kids-L3">🦋 Записатись на курс Foxi L3</button>
+                <button class="cta-button openModal" data-option="kids-L3">🦋 Записатись на курс Foxi L3</button>
             `
         },
         {
@@ -270,7 +271,7 @@ const resultTexts = {
                 Ти вже можеш вести короткі діалоги, розумієш основні тексти та фільми англійською. Тепер час навчитися будувати довші речення й висловлювати свої думки.</p>
                 <p>👉 <b>Рекомендуємо:</b> Foxi L4 — KET English (A2+)</p>
                 <p>🎯 <b>Мета:</b> розуміння складніших розмов і побудова логічних висловлювань.</p>
-                <button class="cta-button" data-option="kids-L4">🌼 Записатись на курс Foxi L4</button>
+                <button class="cta-button openModal" data-option="kids-L4">🌼 Записатись на курс Foxi L4</button>
             `
         },
         {
@@ -281,7 +282,7 @@ const resultTexts = {
                 Можеш висловити думку, вести діалог, описати свої почуття та події. Час вдосконалювати граматику й упевненість.</p>
                 <p>👉 <b>Рекомендуємо:</b> Foxi L5 — English Upgrade (A2+/B1-)</p>
                 <p>🎯 <b>Мета:</b> розвиток розмовних навичок і впевненого письма.</p>
-                <button class="cta-button" data-option="kids-L5">☀️ Записатись на курс Foxi L5</button>
+                <button class="cta-button openModal" data-option="kids-L5">☀️ Записатись на курс Foxi L5</button>
             `
         },
         {
@@ -292,7 +293,7 @@ const resultTexts = {
                 Ти вільно спілкуєшся на знайомі теми, розумієш деталі розмов і текстів. Далі — удосконалення стилю й виразності.</p>
                 <p>👉 <b>Рекомендуємо:</b> Foxi L6 — English for Teens (B1)</p>
                 <p>🎯 <b>Мета:</b> плавна, впевнена розмова, сторітелінг і побудова власної думки.</p>
-                <button class="cta-button" data-option="kids-L6">🌊 Записатись на курс Foxi L6</button>
+                <button class="cta-button openModal" data-option="kids-L6">🌊 Записатись на курс Foxi L6</button>
             `
         },
         {
@@ -303,7 +304,7 @@ const resultTexts = {
                 Ти мислиш англійською, можеш аргументувати, дискутувати й писати есе. Це рівень підготовки до міжнародних іспитів і реального життя англійською.</p>
                 <p>👉 <b>Рекомендуємо:</b> Foxi L7 — Advanced English for Teens (B2)</p>
                 <p>🎯 <b>Мета:</b> природна мова, дебати, публічні виступи.</p>
-                <button class="cta-button" data-option="kids-L7">🦊 Записатись на курс Foxi L7</button>
+                <button class="cta-button openModal" data-option="kids-L7">🦊 Записатись на курс Foxi L7</button>
             `
         },
     ],
@@ -316,7 +317,7 @@ const resultTexts = {
             <b>Вітаємо на старті вашої англійської!</b><br>
             Почніть з базових тем — ми допоможемо впевнено зробити перший крок!<br><br>
             <b>Рекомендація:</b> Курс Starter (Pre-A1 → A1)<br>
-            <button class="cta-button" data-option="Pre-A1">Записатися на Foxi Starter</button>
+            <button class="cta-button openModal" data-option="Pre-A1">Записатися на Foxi Starter</button>
             </p>`
         },
         {
@@ -326,7 +327,7 @@ const resultTexts = {
             <p>
             Ви вже розумієте прості слова та фрази! Час розвивати впевнене говоріння.<br><br>
             <b>Рекомендація:</b> Foxi A1 — англійська для щоденного життя.<br>
-            <button class="cta-button" data-option="A1">Приєднатися до курсу A1</button>
+            <button class="cta-button openModal" data-option="A1">Приєднатися до курсу A1</button>
             </p>`
         },
         {
@@ -336,7 +337,7 @@ const resultTexts = {
             <p>
             Ви — комунікатор! Можете говорити про день, плани, досвід. Наступний крок — плавність у мові.<br><br>
             <b>Рекомендація:</b> Foxi A2 — розмовна англійська.<br>
-            <button class="cta-button" data-option="A2">Записатись на курс A2</button>
+            <button class="cta-button openModal" data-option="A2">Записатись на курс A2</button>
             </p>`
         },
         {
@@ -346,7 +347,7 @@ const resultTexts = {
             <p>
             Ви вже спілкуєтесь впевнено! Зміцніть навички, щоб звучати природно та легко.<br><br>
             <b>Рекомендація:</b> Foxi B1 — розмовна англійська для щоденного спілкування.<br>
-            <button class="cta-button" data-option="B1">Почати навчання на B1</button>
+            <button class="cta-button openModal" data-option="B1">Почати навчання на B1</button>
             </p>`
         },
         {
@@ -356,7 +357,7 @@ const resultTexts = {
             <p>
             Ви вільно спілкуєтесь англійською! Час розвинути аргументацію та вплив у мові.<br><br>
             <b>Рекомендація:</b> Foxi B2 — професійна англійська.<br>
-            <button class="cta-button" data-option="B2">Приєднатися до курсу B2</button>
+            <button class="cta-button openModal" data-option="B2">Приєднатися до курсу B2</button>
             </p>`
         },
         {
@@ -366,7 +367,7 @@ const resultTexts = {
             <p>
             Ви володієте англійською як профі. Далі — тон, стиль і переконливість.<br><br>
             <b>Рекомендація:</b> FLOW C1+ Mastery — англійська для лідерів.<br>
-            <button class="cta-button" data-option="C1">Записатись на курс C1</button>
+            <button class="cta-button openModal" data-option="C1">Записатись на курс C1</button>
             </p>`
         },
     ],
@@ -385,7 +386,50 @@ function endQuiz() {
     resultText.textContent = `${userData.name}, ваш результат: ${score} з ${selectedQuiz.length} балів.`;
     engLevel.innerHTML = match ? match.html : `<p>Рівень не визначено. Спробуйте ще раз!</p>`;
 
-    // TODO: тут можна додати відправку результату на пошту або в базу
+    // === 🔹 Формуємо дані для відправки ===
+    const totalQuestions = selectedQuiz.length;
+    let courseLevel = "Невизначено";
+
+    if (quizType === "kids") {
+        if (score <= 5) courseLevel = "Foxi L1 — Starters (Pre-A1)";
+        else if (score <= 10) courseLevel = "Foxi L2 — Movers (A1)";
+        else if (score <= 15) courseLevel = "Foxi L3 — Flyers (A2)";
+        else if (score <= 20) courseLevel = "Foxi L4 — KET for Schools (A2+)";
+        else if (score <= 24) courseLevel = "Foxi L5 — KET+ (A2+/B1-)";
+        else if (score <= 28) courseLevel = "Foxi L6 — PET for Schools (B1)";
+        else courseLevel = "Foxi L7 — FCE for Schools (B2)";
+    } else {
+        if (score <= 5) courseLevel = "Starter (Pre-A1 → A1)";
+        else if (score <= 13) courseLevel = "Foxi A1 — Англійська для щоденного життя";
+        else if (score <= 25) courseLevel = "A2 — Реальна англійська та впевнене говоріння";
+        else if (score <= 35) courseLevel = "FLOW B1 — Розмовна англійська та розвиток упевненості";
+        else if (score <= 45) courseLevel = "Foxi B2 — Просунута комунікація для життя та роботи";
+        else courseLevel = "FLOW C1+ Mastery — Англійська для лідерів і креаторів";
+    }
+
+    const formData = {
+        quizType,
+        name: userData.name,
+        email: userData.email,
+        phone: userData.phone,
+        score,
+        total: totalQuestions,
+        courseLevel
+    };
+
+    // === 🔹 Відправляємо дані на сервер ===
+    fetch("../php/send_quiz_result.php", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData)
+    })
+    .then(res => res.text())
+    .then(response => {
+        console.log("✅ Результат відправлено:", response);
+    })
+    .catch(err => {
+        console.error("❌ Помилка при відправці результатів:", err);
+    });
 }
 
 // === Почати заново ===

@@ -16,36 +16,47 @@ async function findCertificate() {
     const name2 = parts[1].toLowerCase();
 
     try {
-        // ⚠️ Потрібно, щоб на сервері був PHP або API, що повертає список файлів з папки /certificates/
-        // const response = await fetch('certificates_list.json'); // простий JSON зі списком файлів
+        // Отримуємо список файлів із PHP
         const response = await fetch('../php/certificates_list.php');
-
         const files = await response.json();
 
         let foundFile = null;
 
         files.forEach(file => {
             const clean = file.replace(/\.(jpg|jpeg|png)$/i, '').toLowerCase();
-            const [last, first] = clean.split('-');
-            if (
-                (last === name1 && first === name2) ||
-                (last === name2 && first === name1)
-            ) {
-                foundFile = file;
+
+            // 🔹 підтримуємо обидва варіанти назв: "Петренко Петро" і "Петренко-Петро"
+            const parts = clean.split(/[\s\-]+/);
+
+            if (parts.length >= 2) {
+                const [last, first] = parts;
+
+                if (
+                    (last === name1 && first === name2) ||
+                    (last === name2 && first === name1)
+                ) {
+                    foundFile = file;
+                }
             }
         });
 
-
         if (foundFile) {
             result.innerHTML = `
-        <div class="cert-card">
-          <img src="../certificates/${foundFile}" alt="Ваш сертифікат">
-        </div>
-        <br>
-        <a href="../certificates/${foundFile}" download class="download-btn"><i class="fa-solid fa-download"></i> Завантажити сертифікат</a>
-      `;
+                <div class="cert-card">
+                    <img src="../certificates/${foundFile}" alt="Ваш сертифікат">
+                </div>
+                <br>
+                <a href="../certificates/${foundFile}" download class="download-btn">
+                    <i class="fa-solid fa-download"></i> Завантажити сертифікат
+                </a>
+            `;
         } else {
-            result.innerHTML = `<div class="error">Сертифікат не знайдено 😔<br>Перевірте правильність введення прізвища та імені у форматі &laquo;Петро&nbsp;Петренко&raquo;</div>`;
+            result.innerHTML = `
+                <div class="error">
+                    Сертифікат не знайдено 😔<br>
+                    Перевірте правильність введення прізвища та імені у форматі 
+                    &laquo;Петренко&nbsp;Петро&raquo;
+                </div>`;
         }
     } catch (err) {
         console.error(err);
