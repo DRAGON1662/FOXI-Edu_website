@@ -76,6 +76,9 @@ section .container {
     position: absolute;
     z-index: -1;
 }
+.hero-section .img-side img {
+  will-change: transform;
+}
 
 @keyframes float {
 

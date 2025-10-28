@@ -106,6 +106,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (container) {
             if (container.classList.contains('open')) {
                 container.classList.remove('open');
+                container.style.display = "none";
             }
         }
 
