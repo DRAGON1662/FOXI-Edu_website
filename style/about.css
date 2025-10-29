@@ -84,10 +84,11 @@
 }
 
 .info-left p {
-    font-size: 18px;
+    font-size: 22px;
     line-height: 1.5;
-    max-width: 800px;
+    max-width: 1000px;
     margin: 0 auto;
+    color: #000;
 }
 
 .info-left ul,
@@ -167,7 +168,7 @@
 
 .about-us .question-left {
     left: 25%;
-    top: 64%;
+    top: 50%;
     max-width: 1000px;
 }
 

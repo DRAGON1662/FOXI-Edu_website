@@ -9,7 +9,7 @@
     /* z-index: -3; */
 }
 .about-us .waves {
-    bottom: -150px;
+    bottom: -110px;
     transform: scaleY(-1);
     z-index: 1;
     height: 10%;

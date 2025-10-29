@@ -142,6 +142,24 @@
     z-index: 2;
 }
 
+.adv-card:nth-child(3) {
+    display: flex;
+    flex-direction: row-reverse;
+    gap: 20px;
+}
+
+.adv-card:nth-child(3) .adv-info {
+    text-align: right;
+}
+
+.adv-card:nth-child(3) p {
+    width: 100%;
+}
+
+.adv-card video.platform-mobile {
+    max-width: 200px;
+}
+
 .adv-card img {
     position: absolute;
     right: -20px;
@@ -340,6 +358,10 @@
         min-height: 200px;
     }
 
+    .adv-card:nth-child(3) video {
+        display: none;
+    }
+
     .adv-content {
         display: flex;
         flex-direction: column;
@@ -424,6 +446,10 @@
         min-height: 0;
     }
 
+    .adv-card:nth-child(3) video {
+        display: block;
+    }
+
     .teachers-bg {
         background-size: 100%;
         background-position: center bottom;
@@ -461,6 +487,10 @@
 
     .adv-card:hover {
         background: rgba(255, 255, 255, 0.6);
+    }
+
+    .adv-card:nth-child(3) video{
+        max-width: 140px;
     }
 
     .adv-card img {
@@ -543,6 +573,17 @@
         margin-top: 330px;
         padding: 12px 28px;
         font-size: 14px;
+    }
+}
+@media screen and (max-width: 450px){
+    .adv-card:nth-child(3){
+        flex-direction: column;
+    }
+    .adv-card:nth-child(3) video{
+        margin: 0 auto;
+    }
+    .adv-card:nth-child(3) .adv-info{
+        text-align: left;
     }
 }
 
